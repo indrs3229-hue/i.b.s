@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My MS Word Editor</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #e9edf3;
+            color: #222;
+        }
+
+        /* HEADER */
+        .header {
+            background: #185abd;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .header button {
+            padding: 9px 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* MENU */
+        .menu {
+            background: white;
+            padding: 12px;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            border-bottom: 1px solid #ccc;
+        }
+
+        .menu button {
+            border: none;
+            background: transparent;
+            padding: 8px 12px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .menu button:hover {
+            background: #e5efff;
+            border-radius: 5px;
+        }
+
+        /* TOOLBAR */
+        .toolbar {
+            background: #f8f9fc;
+            padding: 12px;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            border-bottom: 1px solid #ccc;
+        }
+
+        .toolbar button,
+        .toolbar select {
+            min-height: 35px;
+            padding: 6px 10px;
+            border: 1px solid #ccc;
+            background: white;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .toolbar button:hover {
+            background: #dceaff;
+        }
+
+        .toolbar input[type="color"] {
+            width: 38px;
+            height: 35px;
+            cursor: pointer;
+            border: 1px solid #ccc;
+            background: white;
+        }
+
+        /* WORKSPACE */
+        .workspace {
+            padding: 30px 15px;
+            min-height: 75vh;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        /* PAGE */
+        .page {
+            background: white;
+            width: 100%;
+            max-width: 850px;
+            min-height: 1100px;
+            padding: 80px;
+            box-shadow: 0 2px 12px #0002;
+        }
+
+        #editor {
+            width: 100%;
+            min-height: 930px;
+            outline: none;
+            font-size: 16px;
+            line-height: 1.7;
+            overflow-wrap: anywhere;
+        }
+
+        #editor:empty:before {
+            content: "Start typing your document here...";
+            color: #aaa;
+            pointer-events: none;
+        }
+
+        #editor img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        #editor table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 10px 0;
+        }
+
+        #editor td,
+        #editor th {
+            border: 1px solid #555;
+            padding: 8px;
+            min-width: 50px;
+        }
+
+        /* STATUS BAR */
+        .status {
+            background: #185abd;
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            font-size: 13px;
+        }
+
+        /* MOBILE */
+        @media(max-width:600px) {
+
+            .header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            .logo {
+                width: 100%;
+            }
+
+            .menu {
+                gap: 3px;
+                padding: 7px;
+            }
+
+            .menu button {
+                padding: 8px;
+                font-size: 12px;
+            }
+
+            .toolbar {
+                gap: 6px;
+                padding: 8px;
+            }
+
+            .toolbar button,
+            .toolbar select {
+                font-size: 12px;
+                padding: 6px;
+            }
+
+            .workspace {
+                padding: 10px 5px;
+            }
+
+            .page {
+                padding: 25px 18px;
+                min-height: 750px;
+            }
+
+            #editor {
+                min-height: 680px;
+                font-size: 15px;
+            }
+
+            .status {
+                justify-content: center;
+            }
+        }
+
+        /* PRINT */
+        @media print {
+            body {
+                background: white;
+            }
+
+            .header,
+            .menu,
+            .toolbar,
+            .status {
+                display: none !important;
+            }
+
+            .workspace {
+                padding: 0;
+                display: block;
+            }
+
+            .page {
+                box-shadow: none;
+                max-width: none;
+                padding: 20mm;
+                min-height: auto;
+            }
+
+            #editor {
+                min-height: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">📘 My MS Word</div>
+
+        <div>
+            <button onclick="newDocument()">New</button>
+            <button onclick="saveDocument()">💾 Save</button>
+            <button onclick="window.print()">🖨 Print</button>
+        </div>
+
+    </header>
+
+    <!-- MENU -->
+    <nav class="menu">
+
+        <button onclick="newDocument()">File</button>
+        <button onclick="document.getElementById('openFile').click()">Open</button>
+        <button onclick="saveDocument()">Save</button>
+        <button onclick="window.print()">Print</button>
+        <button onclick="toggleFullScreen()">Full Screen</button>
+
+        <input type="file" id="openFile" accept=".html,.txt,.doc,.docx" hidden>
+
+    </nav>
+
+    <!-- TOOLBAR -->
+    <section class="toolbar">
+
+        <!-- FONT -->
+        <select id="fontName" onchange="setFont(this.value)">
+            <option value="Arial">Arial</option>
+            <option value="Times New Roman">Times New Roman</option>
+            <option value="Calibri">Calibri</option>
+            <option value="Verdana">Verdana</option>
+            <option value="Georgia">Georgia</option>
+            <option value="Courier New">Courier New</option>
+        </select>
+
+        <select onchange="setFontSize(this.value)">
+            <option value="3">16px</option>
+            <option value="1">10px</option>
+            <option value="2">13px</option>
+            <option value="4">18px</option>
+            <option value="5">24px</option>
+            <option value="6">32px</option>
+            <option value="7">48px</option>
+        </select>
+
+        <!-- TEXT STYLE -->
+        <button onclick="format('bold')" title="Bold"><b>B</b></button>
+        <button onclick="format('italic')" title="Italic"><i>I</i></button>
+        <button onclick="format('underline')" title="Underline"><u>U</u></button>
+        <button onclick="format('strikeThrough')" title="Strike">S̶</button>
+
+        <!-- COLORS -->
+        <label title="Text Color">
+            Text
+            <input type="color" onchange="format('foreColor',this.value)" value="#000000">
+        </label>
+
+        <label title="Highlight Color">
+            Highlight
+            <input type="color" onchange="format('hiliteColor',this.value)" value="#ffff00">
+        </label>
+
+        <!-- ALIGNMENT -->
+        <button onclick="format('justifyLeft')" title="Left">☰</button>
+        <button onclick="format('justifyCenter')" title="Center">≡</button>
+        <button onclick="format('justifyRight')" title="Right">☷</button>
+        <button onclick="format('justifyFull')" title="Justify">▤</button>
+
+        <!-- LISTS -->
+        <button onclick="format('insertUnorderedList')" title="Bullet List">• List</button>
+        <button onclick="format('insertOrderedList')" title="Number List">1. List</button>
+
+        <!-- HEADINGS -->
+        <select onchange="setHeading(this.value);this.value=''">
+            <option value="">Heading</option>
+            <option value="h1">Heading 1</option>
+            <option value="h2">Heading 2</option>
+            <option value="h3">Heading 3</option>
+            <option value="p">Normal</option>
+        </select>
+
+        <!-- OTHER -->
+        <button onclick="format('undo')" title="Undo">↶</button>
+        <button onclick="format('redo')" title="Redo">↷</button>
+        <button onclick="format('removeFormat')" title="Clear Formatting">Clear</button>
+
+        <button onclick="insertTable()">▦ Table</button>
+
+        <button onclick="document.getElementById('imageFile').click()">🖼 Image</button>
+
+        <input type="file" id="imageFile" accept="image/*" hidden>
+
+    </section>
+
+    <!-- WORKSPACE -->
+    <main class="workspace">
+
+        <div class="page">
+
+            <div id="editor" contenteditable="true" spellcheck="true"></div>
+
+        </div>
+
+    </main>
+
+    <!-- STATUS -->
+    <footer class="status">
+
+        <span id="wordCount">Words: 0</span>
+
+        <span id="charCount">Characters: 0</span>
+
+        <span id="lineCount">Lines: 0</span>
+
+        <span>My MS Word Editor</span>
+
+    </footer>
+
+
+    <script>
+
+        // EDITOR
+        const editor = document.getElementById("editor");
+
+        // FORMAT COMMAND
+        function format(command, value = null) {
+
+            editor.focus();
+
+            document.execCommand(command, false, value);
+
+            updateCount();
+        }
+
+        // FONT FAMILY
+        function setFont(font) {
+
+            editor.focus();
+
+            document.execCommand("fontName", false, font);
+
+        }
+
+        // FONT SIZE
+        function setFontSize(size) {
+
+            editor.focus();
+
+            document.execCommand("fontSize", false, size);
+
+        }
+
+        // HEADING
+        function setHeading(tag) {
+
+            if (!tag) return;
+
+            editor.focus();
+
+            document.execCommand("formatBlock", false, tag);
+
+        }
+
+        // NEW DOCUMENT
+        function newDocument() {
+
+            let confirmNew = confirm("Create a new document? Unsaved changes will be lost.");
+
+            if (confirmNew) {
+
+                editor.innerHTML = "";
+
+                updateCount();
+
+            }
+
+        }
+
+        // SAVE DOCUMENT
+        function saveDocument() {
+
+            let content = editor.innerHTML;
+
+            let fullHTML = `
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>My Document</title>
+<style>
+body{
+    font-family:Arial;
+    padding:40px;
+    line-height:1.7;
+}
+table{
+    border-collapse:collapse;
+    width:100%;
+}
+td,th{
+    border:1px solid black;
+    padding:8px;
+}
+img{
+    max-width:100%;
+}
+</style>
+</head>
+<body>
+${content}
+</body>
+</html>`;
+
+            let blob = new Blob([fullHTML], {
+                type: "text/html"
+            });
+
+            let url = URL.createObjectURL(blob);
+
+            let link = document.createElement("a");
+
+            link.href = url;
+            link.download = "My-Document.html";
+
+            link.click();
+
+            URL.revokeObjectURL(url);
+
+        }
+
+        // OPEN DOCUMENT
+        document.getElementById("openFile").addEventListener("change", function (e) {
+
+            let file = e.target.files[0];
+
+            if (!file) return;
+
+            let reader = new FileReader();
+
+            reader.onload = function () {
+
+                if (file.name.endsWith(".txt")) {
+
+                    editor.textContent = reader.result;
+
+                } else {
+
+                    editor.innerHTML = reader.result;
+
+                }
+
+                updateCount();
+
+            };
+
+            reader.readAsText(file);
+
+            e.target.value = "";
+
+        });
+
+        // INSERT TABLE
+        function insertTable() {
+
+            let rows = prompt("Enter number of rows:", "3");
+
+            let cols = prompt("Enter number of columns:", "3");
+
+            rows = Number(rows);
+            cols = Number(cols);
+
+            if (!Number.isInteger(rows) || !Number.isInteger(cols) ||
+                rows < 1 || cols < 1 || rows > 20 || cols > 15) {
+
+                alert("Please enter rows from 1-20 and columns from 1-15.");
+
+                return;
+
+            }
+
+            let table = "<table><tbody>";
+
+            for (let i = 0; i < rows; i++) {
+
+                table += "<tr>";
+
+                for (let j = 0; j < cols; j++) {
+
+                    table += "<td><br></td>";
+
+                }
+
+                table += "</tr>";
+
+            }
+
+            table += "</tbody></table><p><br></p>";
+
+            editor.focus();
+
+            document.execCommand("insertHTML", false, table);
+
+        }
+
+        // INSERT IMAGE
+        document.getElementById("imageFile").addEventListener("change", function (e) {
+
+            let file = e.target.files[0];
+
+            if (!file) return;
+
+            if (!file.type.startsWith("image/")) {
+
+                alert("Please select an image.");
+
+                return;
+
+            }
+
+            let reader = new FileReader();
+
+            reader.onload = function () {
+
+                editor.focus();
+
+                document.execCommand(
+                    "insertHTML",
+                    false,
+                    `<img src="${reader.result}" alt="Inserted image"><p><br></p>`
+                );
+
+            };
+
+            reader.readAsDataURL(file);
+
+            e.target.value = "";
+
+        });
+
+        // FULL SCREEN
+        function toggleFullScreen() {
+
+            if (!document.fullscreenElement) {
+
+                document.documentElement.requestFullscreen?.();
+
+            } else {
+
+                document.exitFullscreen?.();
+
+            }
+
+        }
+
+        // WORD COUNT
+        function updateCount() {
+
+            let text = editor.innerText.trim();
+
+            let words = text ? text.split(/\s+/).length : 0;
+
+            let chars = text.length;
+
+            let lines = text ? text.split(/\n/).length : 0;
+
+            document.getElementById("wordCount").innerText =
+                "Words: " + words;
+
+            document.getElementById("charCount").innerText =
+                "Characters: " + chars;
+
+            document.getElementById("lineCount").innerText =
+                "Lines: " + lines;
+
+        }
+
+        // UPDATE AUTOMATICALLY
+        editor.addEventListener("input", updateCount);
+
+        // KEYBOARD SHORTCUTS
+        editor.addEventListener("keydown", function (e) {
+
+            if (e.ctrlKey && e.key.toLowerCase() === "s") {
+
+                e.preventDefault();
+
+                saveDocument();
+
+            }
+
+            if (e.ctrlKey && e.key.toLowerCase() === "b") {
+
+                e.preventDefault();
+
+                format("bold");
+
+            }
+
+            if (e.ctrlKey && e.key.toLowerCase() === "i") {
+
+                e.preventDefault();
+
+                format("italic");
+
+            }
+
+            if (e.ctrlKey && e.key.toLowerCase() === "u") {
+
+                e.preventDefault();
+
+                format("underline");
+
+            }
+
+        });
+
+        // INITIAL COUNT
+        updateCount();
+
+    </script>
+
+</body>
+
+</html>

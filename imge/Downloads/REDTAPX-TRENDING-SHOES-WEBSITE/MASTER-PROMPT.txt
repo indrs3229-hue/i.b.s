@@ -1,0 +1,21 @@
+REDTAPX SHOES BRAND — 50X PREMIUM MASTER PROMPT
+
+Build a premium, fully responsive footwear e-commerce website named REDTAPX SHOES BRAND using semantic HTML5, modern CSS3, and vanilla JavaScript only. The design should feel like a high-end sports-fashion storefront: bold red, black, white, charcoal and light grey; crisp typography; generous spacing; polished product cards; subtle motion; mobile-first layouts; accessible contrast; and fast-loading optimized images.
+
+BRAND & CONTACT
+Brand: REDTAPX SHOES BRAND
+Tagline: STEP INTO YOUR STYLE — Premium Quality Shoes for Every Generation
+Phone / WhatsApp: +91 9166485866
+WhatsApp URL: https://wa.me/919166485866
+
+PRODUCT COVERAGE
+Include footwear for babies, baby boys, baby girls, kids, boys, girls, women, men and senior men. Include sneakers, running shoes, sports shoes, walking shoes, casual shoes, formal shoes, party shoes, sandals, slippers, boots, loafers, school shoes, football shoes, basketball shoes, training shoes and travel shoes. Feature a clearly marked Trending Now / New Arrivals collection with current-looking silhouettes such as retro high-tops, chunky trainers, clean court sneakers, knit runners, neutral beige lifestyle shoes and black performance runners. Use distinct shoe-only product photography; do not place text or category labels inside product photos.
+
+PAGES / VIEWS (AT LEAST 20)
+Create at least 20 individually addressable views: Home, Shop All, New Arrivals, Best Sellers, Trending, Sale, Baby Shoes, Baby Boy, Baby Girl, Kids Shoes, Boys Shoes, Girls Shoes, Women Shoes, Women Sneakers, Women Sports, Women Casual, Women Sandals, Men Shoes, Men Sneakers, Men Sports, Men Running, Men Casual, Men Formal, Men Boots, Senior Men, Senior Comfort, Walking Shoes, Running Shoes, Training Shoes, Basketball Shoes, Football Shoes, Slip-On Shoes, Loafers, Sandals, Slippers, School Shoes, Party Wear, Travel Shoes, About, Contact, FAQ, Shipping Policy, Returns & Exchanges, Cart and Wishlist. Each view should have its own heading, relevant products/content, and working navigation.
+
+ADVANCED FRONT-END FEATURES
+Responsive desktop/tablet/mobile navigation; mega-category navigation; search; category filters; sorting by price; product quick view; add-to-cart; quantity controls; cart subtotal; wishlist hearts; localStorage persistence; sale badges; ratings display; product image lazy-loading; newsletter form validation; toast notifications; accessible modal; floating WhatsApp support icon; WhatsApp order checkout that composes cart item names, quantities and total into a message; contact links; back-to-top control; and empty states. Keep all buttons functional and avoid fake payment processing. State clearly that stock, size, delivery, final price and payment must be confirmed by the seller.
+
+DELIVERY REQUIREMENTS
+Provide complete runnable source code, not pseudocode. Use separate HTML pages or a clean single-page app with at least 20 real routes/views; shared CSS and JS; reusable product data; comments for easy editing; no frameworks or build tools. Include a README with setup instructions, explain where to replace product images and prices, and ensure all internal links work. Test responsive behavior at 360px, 768px and desktop widths.
