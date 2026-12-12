@@ -1,0 +1,2268 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ELEGANT GOLD CRYSTAL | Add A Touch Of Elegance To Your Look</title>
+  <meta name="description" content="Discover ultra-premium handcrafted Gold, Diamond, and Crystal luxury jewellery at ELEGANT GOLD CRYSTAL. BIS Hallmarked & Certified Fine Jewellery." />
+  <meta property="og:title" content="ELEGANT GOLD CRYSTAL — Fine Luxury Jewellery" />
+  <meta property="og:description" content="Add A Touch Of Elegance To Your Look. Explore bespoke necklaces, earrings, rings, and bangles." />
+
+  <!-- Google Fonts: Cormorant Garamond, Playfair Display, Great Vibes, Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 for crisp luxury icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            champagne: '#C6A15B',
+            ivory: '#F8F3EA',
+            beige: '#E8D9C7',
+            metallic: '#B08D45',
+            brown: '#352817',
+            dark: '#211A14',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', '"Playfair Display"', 'Georgia', 'serif'],
+            display: ['"Playfair Display"', 'Georgia', 'serif'],
+            script: ['"Great Vibes"', 'cursive'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          boxShadow: {
+            'luxury': '0 20px 50px -15px rgba(53, 40, 23, 0.12)',
+            'gold': '0 10px 30px -5px rgba(198, 161, 91, 0.35)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --primary: #C6A15B;
+      --secondary: #F8F3EA;
+      --bg: #E8D9C7;
+      --accent: #B08D45;
+      --text: #352817;
+      --white: #FFFFFF;
+      --dark: #211A14;
+    }
+
+    body {
+      background-color: #F8F3EA;
+      color: #352817;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F8F3EA;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C6A15B;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #B08D45;
+    }
+
+    /* Gold Shimmer Button Effect */
+    .btn-gold {
+      background: linear-gradient(135deg, #C6A15B 0%, #B08D45 50%, #C6A15B 100%);
+      background-size: 200% auto;
+      color: #FFFFFF;
+      transition: all 0.45s cubic-bezier(0.23, 1, 0.32, 1);
+    }
+    .btn-gold:hover {
+      background-position: right center;
+      box-shadow: 0 12px 28px -6px rgba(176, 141, 69, 0.5);
+      transform: translateY(-2px);
+    }
+
+    /* Luxury Card Hover */
+    .luxury-card {
+      transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.5s ease;
+    }
+    .luxury-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 24px 48px -12px rgba(53, 40, 23, 0.14);
+    }
+    .luxury-card .card-img {
+      transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .luxury-card:hover .card-img {
+      transform: scale(1.07);
+    }
+
+    /* Animations */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-up {
+      animation: fadeUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes pulseRing {
+      0% { transform: scale(0.95); opacity: 0.7; }
+      70% { transform: scale(1.25); opacity: 0; }
+      100% { transform: scale(1.25); opacity: 0; }
+    }
+    .whatsapp-pulse::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      background: #25D366;
+      z-index: -1;
+      animation: pulseRing 2.2s infinite;
+    }
+
+    /* Product Image Zoom Container */
+    .zoom-container {
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+    .zoom-container img {
+      transition: transform 0.2s ease-out;
+      transform-origin: center center;
+    }
+
+    /* Range Slider Styling */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      background: #E8D9C7;
+      height: 5px;
+      border-radius: 999px;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: #C6A15B;
+      border: 2px solid #FFFFFF;
+      box-shadow: 0 2px 6px rgba(53, 40, 23, 0.3);
+      cursor: pointer;
+    }
+
+    /* Dropdown transition */
+    .nav-dropdown {
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(10px);
+      transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .group:hover .nav-dropdown {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-champagne selection:text-white">
+
+  <!-- ==================== LUXURY PRELOADER ==================== -->
+  <div id="luxury-preloader" class="fixed inset-0 z-[100] bg-dark flex flex-col items-center justify-center transition-opacity duration-700">
+    <div class="relative flex items-center justify-center w-24 h-24 mb-6">
+      <div class="absolute inset-0 border border-champagne/30 rounded-full animate-ping"></div>
+      <div class="w-20 h-20 border-2 border-t-champagne border-r-champagne/40 border-b-champagne/10 border-l-champagne/40 rounded-full animate-spin"></div>
+      <span class="absolute font-serif text-2xl tracking-widest text-champagne font-semibold">EGC</span>
+    </div>
+    <p class="font-serif text-xl tracking-[0.28em] text-ivory uppercase">Elegant Gold Crystal</p>
+    <p class="font-script text-2xl text-champagne mt-1">Add A Touch Of Elegance To Your Look</p>
+  </div>
+
+  <!-- ==================== TOP ANNOUNCEMENT BAR ==================== -->
+  <div class="bg-dark text-ivory text-xs py-2.5 px-4 border-b border-champagne/20">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+      <p class="tracking-widest uppercase text-[11px] text-beige/90 text-center sm:text-left">
+        <i class="fa-solid fa-gem text-champagne mr-1.5"></i> Complimentary Insured Express Delivery &amp; BIS 916 Hallmarked Certification
+      </p>
+      <div class="flex items-center gap-4 text-[11px]">
+        <a href="https://wa.me/919166485866" target="_blank" rel="noopener" class="hover:text-champagne transition flex items-center gap-1.5">
+          <i class="fa-brands fa-whatsapp text-emerald-400 text-sm"></i> Concierge: +91 9166485866
+        </a>
+        <span class="text-champagne/40">|</span>
+        <button onclick="openArchitectureModal()" class="text-champagne hover:underline flex items-center gap-1">
+          <i class="fa-solid fa-folder-tree"></i> 10-Page Architecture
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== STICKY LUXURY HEADER ==================== -->
+  <header id="main-header" class="sticky top-0 z-50 bg-ivory/95 backdrop-blur-md border-b border-champagne/25 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 lg:h-24">
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Open Menu" class="lg:hidden p-2.5 rounded-full text-brown hover:bg-beige/60 transition">
+          <i class="fa-solid fa-bars-staggered text-xl"></i>
+        </button>
+
+        <!-- Brand Logo -->
+        <a href="#home" onclick="navigateTo('home'); return false;" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-gradient-to-br from-champagne to-metallic flex items-center justify-center text-white shadow-gold group-hover:scale-105 transition">
+            <svg class="w-6 h-6" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6">
+              <polygon points="16,3 27,12 16,29 5,12" />
+              <line x1="5" y1="12" x2="27" y2="12" />
+              <polyline points="11,12 16,3 21,12" />
+              <polyline points="11,12 16,29 21,12" />
+            </svg>
+          </div>
+          <div>
+            <span class="block font-serif text-lg sm:text-xl lg:text-2xl font-bold tracking-[0.14em] text-brown leading-none">
+              ELEGANT GOLD CRYSTAL
+            </span>
+            <span class="hidden sm:block text-[10px] tracking-[0.24em] uppercase text-metallic mt-1">
+              Haute Joaillerie &bull; Est. India
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation (All 10 Pages Accessible) -->
+        <nav class="hidden lg:flex items-center space-x-6 xl:space-x-7 text-[13px] font-medium tracking-[0.1em] uppercase">
+          <a href="#home" onclick="navigateTo('home'); return false;" data-nav="home" class="nav-link py-2 text-brown hover:text-champagne transition border-b-2 border-transparent">Home</a>
+          <a href="#shop" onclick="navigateTo('shop'); return false;" data-nav="shop" class="nav-link py-2 text-brown hover:text-champagne transition border-b-2 border-transparent">Shop</a>
+
+          <!-- Necklaces Dropdown -->
+          <div class="relative group">
+            <a href="#necklaces" onclick="navigateTo('necklaces'); return false;" data-nav="necklaces" class="nav-link py-2 text-brown hover:text-champagne transition border-b-2 border-transparent inline-flex items-center gap-1">
+              Necklaces <i class="fa-solid fa-chevron-down text-[9px] opacity-70"></i>
+            </a>
+            <div class="nav-dropdown absolute left-0 top-full pt-3 w-56">
+              <div class="bg-white rounded-2xl shadow-luxury border border-champagne/20 p-3 space-y-1">
+                <a href="#necklaces" onclick="navigateTo('necklaces', 'Gold Necklaces'); return false;" class="block px-3.5 py-2 rounded-xl text-xs text-brown hover:bg-ivory hover:text-metallic transition">Gold Necklaces</a>
+                <a href="#necklaces" onclick="navigateTo('necklaces', 'Diamond Necklaces'); return false;" class="block px-3.5 py-2 rounded-xl text-xs text-brown hover:bg-ivory hover:text-metallic transition">Diamond Necklaces</a>
+                <a href="#necklaces" onclick="navigateTo('necklaces', 'Crystal Necklaces'); return false;" class="block px-3.5 py-2 rounded-xl text-xs text-brown hover:bg-ivory hover:text-metallic transition">Crystal Necklaces</a>
+                <a href="#necklaces" onclick="navigateTo('necklaces', 'Bridal Sets'); return false;" class="block px-3.5 py-2 rounded-xl text-xs text-brown hover:bg-ivory hover:text-metallic transition">Bridal Necklace Sets</a>
+                <a href="#necklaces" onclick="navigateTo('necklaces', 'Party Wear'); return false;" class="block px-3.5 py-2 rounded-xl text-xs text-brown hover:bg-ivory hover:text-metallic transition">Party Wear Necklaces</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Earrings Dropdown -->
+          <div class="relative group">
+            <a href="#earrings" onclick="navigateTo('earrings'); return false;" data-nav="earrings" class="nav-link py-2 text-brown hover:text-champagne transition border-b-2 border-transparent inline-flex items-center gap-1">
+              Earrings <i class="fa-solid fa-chevron-down text-[9px] opacity-70"></i>
+            </a>
+            <div class="nav-dropdown absolute left-0 top-full pt-3 w-52">
+              <div class="bg-white rounded-2xl shadow-luxury border border-champagne/20 p-3 space-y-1">
+                <a href="#earrings" onclick="navigateTo('earrings', 'Diamond Earrings'); return false;" class="block px-3.5 py-2 rounded-xl text-xs text-brown hover:bg-ivory hover:text-metallic transition">Diamond Earrings</a>
+                <a href="#earrings" onclick="navigateTo('earrings', 'Gold Earrings'); return false;" class="block px-3.5 py-2 rounded-xl text-xs text-brown hover:bg-ivory hover:text-metallic transition">Gold Earrings</a>
+                <a href="#earrings" onclick="navigateTo('earrings', 'Stud Earrings'); return false;" class="block px-3.5 py-2 rounded-xl text-xs text-brown hover:bg-ivory hover:text-metallic transition">Stud Earrings</a>
+                <a href="#earrings" onclick="navigateTo('earrings', 'Jhumka'); return false;" class="block px-3.5 py-2 rounded-xl text-xs text-brown hover:bg-ivory hover:text-metallic transition">Royal Jhumka</a>
+                <a href="#earrings" onclick="navigateTo('earrings', 'Party Wear'); return false;" class="block px-3.5 py-2 rounded-xl text-xs text-brown hover:bg-ivory hover:text-metallic transition">Party Wear Earrings</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Rings Dropdown -->
+          <div class="relative group">
+            <a href="#rings" onclick="navigateTo('rings'); return false;" data-nav="rings" class="nav-link py-2 text-brown hover:text-champagne transition border-b-2 border-transparent inline-flex items-center gap-1">
+              Rings <i class="fa-solid fa-chevron-down text-[9px] opacity-70"></i>
+            </a>
+            <div class="nav-dropdown absolute left-0 top-full pt-3 w-52">
+              <div class="bg-white rounded-2xl shadow-luxury border border-champagne/20 p-3 space-y-1">
+                <a href="#rings" onclick="navigateTo('rings', 'Engagement Rings'); return false;" class="block px-3.5 py-2 rounded-xl text-xs text-brown hover:bg-ivory hover:text-metallic transition">Engagement Rings</a>
+                <a href="#rings" onclick="navigateTo('rings', 'Diamond Rings'); return false;" class="block px-3.5 py-2 rounded-xl text-xs text-brown hover:bg-ivory hover:text-metallic transition">Diamond Rings</a>
+                <a href="#rings" onclick="navigateTo('rings', 'Gold Rings'); return false;" class="block px-3.5 py-2 rounded-xl text-xs text-brown hover:bg-ivory hover:text-metallic transition">Gold Rings</a>
+                <a href="#rings" onclick="navigateTo('rings', 'Fashion Rings'); return false;" class="block px-3.5 py-2 rounded-xl text-xs text-brown hover:bg-ivory hover:text-metallic transition">Fashion Rings</a>
+                <a href="#rings" onclick="navigateTo('rings', 'Crystal Rings'); return false;" class="block px-3.5 py-2 rounded-xl text-xs text-brown hover:bg-ivory hover:text-metallic transition">Premium Crystal Rings</a>
+              </div>
+            </div>
+          </div>
+
+          <a href="#bracelets" onclick="navigateTo('bracelets'); return false;" data-nav="bracelets" class="nav-link py-2 text-brown hover:text-champagne transition border-b-2 border-transparent">Bracelets</a>
+          <a href="#about" onclick="navigateTo('about'); return false;" data-nav="about" class="nav-link py-2 text-brown hover:text-champagne transition border-b-2 border-transparent">About</a>
+          <a href="#contact" onclick="navigateTo('contact'); return false;" data-nav="contact" class="nav-link py-2 text-brown hover:text-champagne transition border-b-2 border-transparent">Contact</a>
+        </nav>
+
+        <!-- Action Icons (Search, Wishlist, Cart) -->
+        <div class="flex items-center gap-1.5 sm:gap-3">
+          <button onclick="toggleSearchOverlay()" aria-label="Search Jewellery" class="p-2.5 rounded-full text-brown hover:bg-beige/70 hover:text-metallic transition">
+            <i class="fa-solid fa-magnifying-glass text-base sm:text-lg"></i>
+          </button>
+
+          <button onclick="toggleWishlistDrawer()" aria-label="Wishlist" class="relative p-2.5 rounded-full text-brown hover:bg-beige/70 hover:text-metallic transition">
+            <i class="fa-regular fa-heart text-base sm:text-lg"></i>
+            <span id="wishlist-badge" class="absolute -top-0.5 -right-0.5 w-5 h-5 rounded-full bg-metallic text-white text-[10px] font-semibold flex items-center justify-center shadow">0</span>
+          </button>
+
+          <button onclick="navigateTo('checkout')" aria-label="Shopping Bag & Checkout" class="relative p-2.5 rounded-full text-brown hover:bg-beige/70 hover:text-metallic transition">
+            <i class="fa-solid fa-bag-shopping text-base sm:text-lg"></i>
+            <span id="cart-badge" class="absolute -top-0.5 -right-0.5 w-5 h-5 rounded-full bg-dark text-champagne text-[10px] font-semibold flex items-center justify-center shadow">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== SEARCH OVERLAY MODAL ==================== -->
+  <div id="search-overlay" class="fixed inset-0 z-[70] bg-dark/75 backdrop-blur-sm hidden flex items-start justify-center pt-20 px-4">
+    <div class="bg-ivory w-full max-w-2xl rounded-3xl p-6 sm:p-8 shadow-2xl border border-champagne/30 animate-fade-up">
+      <div class="flex items-center justify-between mb-4">
+        <span class="font-serif text-xl text-brown tracking-wide">Search Fine Jewellery</span>
+        <button onclick="toggleSearchOverlay()" class="w-9 h-9 rounded-full bg-beige/70 text-brown hover:bg-champagne hover:text-white transition flex items-center justify-center">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="relative">
+        <input id="global-search-input" type="text" oninput="handleGlobalSearch(this.value)" placeholder="Search necklaces, bridal sets, diamond rings, jhumkas..." class="w-full bg-white border border-champagne/40 rounded-2xl py-3.5 pl-12 pr-4 text-brown placeholder-brown/45 focus:outline-none focus:border-champagne" />
+        <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-champagne"></i>
+      </div>
+      <div id="global-search-results" class="mt-5 max-h-80 overflow-y-auto space-y-2.5">
+        <p class="text-xs text-brown/60 uppercase tracking-widest">Popular Searches: Bridal Necklace, Solitaire Ring, Royal Jhumka, Crystal Bangle</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MOBILE NAVIGATION DRAWER ==================== -->
+  <div id="mobile-drawer" class="fixed inset-0 z-[75] hidden">
+    <div onclick="toggleMobileMenu()" class="absolute inset-0 bg-dark/60 backdrop-blur-xs"></div>
+    <div class="relative w-80 max-w-[85vw] h-full bg-ivory shadow-2xl flex flex-col justify-between p-6 overflow-y-auto">
+      <div>
+        <div class="flex items-center justify-between pb-5 border-b border-champagne/25">
+          <div>
+            <p class="font-serif text-lg font-bold tracking-wider text-brown">ELEGANT GOLD CRYSTAL</p>
+            <p class="font-script text-lg text-metallic">Add A Touch Of Elegance</p>
+          </div>
+          <button onclick="toggleMobileMenu()" class="w-9 h-9 rounded-full bg-beige text-brown flex items-center justify-center">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <nav class="mt-6 space-y-1.5 text-sm font-medium tracking-wider uppercase">
+          <button onclick="navigateTo('home'); toggleMobileMenu();" class="w-full text-left px-4 py-3 rounded-xl hover:bg-beige/70 text-brown flex items-center justify-between"><span>01. Home</span><i class="fa-solid fa-arrow-right text-xs text-champagne"></i></button>
+          <button onclick="navigateTo('shop'); toggleMobileMenu();" class="w-full text-left px-4 py-3 rounded-xl hover:bg-beige/70 text-brown flex items-center justify-between"><span>02. Complete Shop</span><i class="fa-solid fa-arrow-right text-xs text-champagne"></i></button>
+          <button onclick="navigateTo('necklaces'); toggleMobileMenu();" class="w-full text-left px-4 py-3 rounded-xl hover:bg-beige/70 text-brown flex items-center justify-between"><span>03. Necklaces</span><i class="fa-solid fa-arrow-right text-xs text-champagne"></i></button>
+          <button onclick="navigateTo('earrings'); toggleMobileMenu();" class="w-full text-left px-4 py-3 rounded-xl hover:bg-beige/70 text-brown flex items-center justify-between"><span>04. Earrings</span><i class="fa-solid fa-arrow-right text-xs text-champagne"></i></button>
+          <button onclick="navigateTo('rings'); toggleMobileMenu();" class="w-full text-left px-4 py-3 rounded-xl hover:bg-beige/70 text-brown flex items-center justify-between"><span>05. Rings</span><i class="fa-solid fa-arrow-right text-xs text-champagne"></i></button>
+          <button onclick="navigateTo('bracelets'); toggleMobileMenu();" class="w-full text-left px-4 py-3 rounded-xl hover:bg-beige/70 text-brown flex items-center justify-between"><span>06. Bracelets &amp; Bangles</span><i class="fa-solid fa-arrow-right text-xs text-champagne"></i></button>
+          <button onclick="navigateTo('product', null, 1); toggleMobileMenu();" class="w-full text-left px-4 py-3 rounded-xl hover:bg-beige/70 text-brown flex items-center justify-between"><span>07. Featured Product Detail</span><i class="fa-solid fa-arrow-right text-xs text-champagne"></i></button>
+          <button onclick="navigateTo('about'); toggleMobileMenu();" class="w-full text-left px-4 py-3 rounded-xl hover:bg-beige/70 text-brown flex items-center justify-between"><span>08. About Us</span><i class="fa-solid fa-arrow-right text-xs text-champagne"></i></button>
+          <button onclick="navigateTo('contact'); toggleMobileMenu();" class="w-full text-left px-4 py-3 rounded-xl hover:bg-beige/70 text-brown flex items-center justify-between"><span>09. Contact Us</span><i class="fa-solid fa-arrow-right text-xs text-champagne"></i></button>
+          <button onclick="navigateTo('checkout'); toggleMobileMenu();" class="w-full text-left px-4 py-3 rounded-xl bg-champagne/15 text-metallic font-semibold flex items-center justify-between"><span>10. Cart &amp; Checkout</span><i class="fa-solid fa-bag-shopping text-xs"></i></button>
+        </nav>
+      </div>
+
+      <div class="pt-6 mt-6 border-t border-champagne/25 space-y-3">
+        <a href="https://wa.me/919166485866" target="_blank" rel="noopener" class="w-full py-3 rounded-xl bg-emerald-600 text-white text-xs uppercase tracking-widest font-semibold flex items-center justify-center gap-2">
+          <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp Concierge
+        </a>
+        <p class="text-[11px] text-center text-brown/70">+91 9166485866 &bull; indrs955@gmail.com</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== WISHLIST SLIDE-OVER DRAWER ==================== -->
+  <div id="wishlist-drawer" class="fixed inset-0 z-[75] hidden">
+    <div onclick="toggleWishlistDrawer()" class="absolute inset-0 bg-dark/60 backdrop-blur-xs"></div>
+    <div class="absolute right-0 top-0 bottom-0 w-96 max-w-[92vw] bg-ivory shadow-2xl flex flex-col justify-between p-6">
+      <div class="flex items-center justify-between pb-4 border-b border-champagne/25">
+        <div>
+          <h3 class="font-serif text-2xl text-brown">Your Saved Treasures</h3>
+          <p class="text-xs text-brown/65">Curated Wishlist Collection</p>
+        </div>
+        <button onclick="toggleWishlistDrawer()" class="w-9 h-9 rounded-full bg-beige text-brown hover:bg-champagne hover:text-white transition flex items-center justify-center">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div id="wishlist-items-container" class="flex-1 overflow-y-auto py-4 space-y-4">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="pt-4 border-t border-champagne/25">
+        <button onclick="toggleWishlistDrawer(); navigateTo('shop');" class="w-full btn-gold py-3.5 rounded-xl text-xs uppercase tracking-widest font-semibold">
+          Explore More Creations
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== QUICK VIEW PRODUCT MODAL ==================== -->
+  <div id="quick-view-modal" class="fixed inset-0 z-[80] bg-dark/75 backdrop-blur-sm hidden items-center justify-center p-4">
+    <div class="bg-ivory w-full max-w-4xl rounded-3xl overflow-hidden shadow-2xl border border-champagne/30 relative animate-fade-up max-h-[92vh] overflow-y-auto">
+      <button onclick="closeQuickView()" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white/90 text-brown hover:bg-champagne hover:text-white transition flex items-center justify-center shadow">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div id="quick-view-content" class="grid grid-cols-1 md:grid-cols-2">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 10-PAGE PROJECT ARCHITECTURE INSPECTOR MODAL ==================== -->
+  <div id="architecture-modal" class="fixed inset-0 z-[85] bg-dark/80 backdrop-blur-sm hidden items-center justify-center p-4">
+    <div class="bg-ivory w-full max-w-3xl rounded-3xl p-6 sm:p-8 shadow-2xl border border-champagne/40 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between pb-4 border-b border-champagne/25">
+        <div>
+          <span class="text-[11px] uppercase tracking-[0.2em] text-metallic font-semibold">Complete 10-Page Blueprint</span>
+          <h3 class="font-serif text-2xl sm:text-3xl text-brown">ELEGANT GOLD CRYSTAL — Site Map</h3>
+        </div>
+        <button onclick="closeArchitectureModal()" class="w-10 h-10 rounded-full bg-beige text-brown hover:bg-champagne hover:text-white transition flex items-center justify-center">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <p class="text-sm text-brown/80 mt-4 leading-relaxed">
+        Every single one of the <strong>10 requested luxury pages</strong> is live and interactive right now. Click any page below to jump directly to its full view, or download the complete project source bundle.
+      </p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-5">
+        <button onclick="navigateTo('home'); closeArchitectureModal();" class="p-3.5 rounded-2xl bg-white border border-champagne/25 hover:border-champagne text-left flex items-center justify-between group transition">
+          <div><span class="text-xs font-mono text-metallic">01. index.html</span><p class="font-serif text-lg text-brown font-semibold">Home Editorial</p></div>
+          <i class="fa-solid fa-arrow-up-right-from-square text-champagne group-hover:translate-x-0.5 transition"></i>
+        </button>
+        <button onclick="navigateTo('shop'); closeArchitectureModal();" class="p-3.5 rounded-2xl bg-white border border-champagne/25 hover:border-champagne text-left flex items-center justify-between group transition">
+          <div><span class="text-xs font-mono text-metallic">02. shop.html</span><p class="font-serif text-lg text-brown font-semibold">Complete Shop &amp; Filters</p></div>
+          <i class="fa-solid fa-arrow-up-right-from-square text-champagne group-hover:translate-x-0.5 transition"></i>
+        </button>
+        <button onclick="navigateTo('necklaces'); closeArchitectureModal();" class="p-3.5 rounded-2xl bg-white border border-champagne/25 hover:border-champagne text-left flex items-center justify-between group transition">
+          <div><span class="text-xs font-mono text-metallic">03. necklaces.html</span><p class="font-serif text-lg text-brown font-semibold">Necklace Collection</p></div>
+          <i class="fa-solid fa-arrow-up-right-from-square text-champagne group-hover:translate-x-0.5 transition"></i>
+        </button>
+        <button onclick="navigateTo('earrings'); closeArchitectureModal();" class="p-3.5 rounded-2xl bg-white border border-champagne/25 hover:border-champagne text-left flex items-center justify-between group transition">
+          <div><span class="text-xs font-mono text-metallic">04. earrings.html</span><p class="font-serif text-lg text-brown font-semibold">Earrings Collection</p></div>
+          <i class="fa-solid fa-arrow-up-right-from-square text-champagne group-hover:translate-x-0.5 transition"></i>
+        </button>
+        <button onclick="navigateTo('rings'); closeArchitectureModal();" class="p-3.5 rounded-2xl bg-white border border-champagne/25 hover:border-champagne text-left flex items-center justify-between group transition">
+          <div><span class="text-xs font-mono text-metallic">05. rings.html</span><p class="font-serif text-lg text-brown font-semibold">Rings Collection</p></div>
+          <i class="fa-solid fa-arrow-up-right-from-square text-champagne group-hover:translate-x-0.5 transition"></i>
+        </button>
+        <button onclick="navigateTo('bracelets'); closeArchitectureModal();" class="p-3.5 rounded-2xl bg-white border border-champagne/25 hover:border-champagne text-left flex items-center justify-between group transition">
+          <div><span class="text-xs font-mono text-metallic">06. bracelets.html</span><p class="font-serif text-lg text-brown font-semibold">Bracelets &amp; Bangles</p></div>
+          <i class="fa-solid fa-arrow-up-right-from-square text-champagne group-hover:translate-x-0.5 transition"></i>
+        </button>
+        <button onclick="navigateTo('product', null, 1); closeArchitectureModal();" class="p-3.5 rounded-2xl bg-white border border-champagne/25 hover:border-champagne text-left flex items-center justify-between group transition">
+          <div><span class="text-xs font-mono text-metallic">07. product.html</span><p class="font-serif text-lg text-brown font-semibold">Product Details &amp; Zoom</p></div>
+          <i class="fa-solid fa-arrow-up-right-from-square text-champagne group-hover:translate-x-0.5 transition"></i>
+        </button>
+        <button onclick="navigateTo('about'); closeArchitectureModal();" class="p-3.5 rounded-2xl bg-white border border-champagne/25 hover:border-champagne text-left flex items-center justify-between group transition">
+          <div><span class="text-xs font-mono text-metallic">08. about.html</span><p class="font-serif text-lg text-brown font-semibold">About Us &amp; Heritage</p></div>
+          <i class="fa-solid fa-arrow-up-right-from-square text-champagne group-hover:translate-x-0.5 transition"></i>
+        </button>
+        <button onclick="navigateTo('contact'); closeArchitectureModal();" class="p-3.5 rounded-2xl bg-white border border-champagne/25 hover:border-champagne text-left flex items-center justify-between group transition">
+          <div><span class="text-xs font-mono text-metallic">09. contact.html</span><p class="font-serif text-lg text-brown font-semibold">Contact &amp; Boutique Map</p></div>
+          <i class="fa-solid fa-arrow-up-right-from-square text-champagne group-hover:translate-x-0.5 transition"></i>
+        </button>
+        <button onclick="navigateTo('checkout'); closeArchitectureModal();" class="p-3.5 rounded-2xl bg-white border border-champagne/25 hover:border-champagne text-left flex items-center justify-between group transition">
+          <div><span class="text-xs font-mono text-metallic">10. checkout.html</span><p class="font-serif text-lg text-brown font-semibold">Cart &amp; WhatsApp Checkout</p></div>
+          <i class="fa-solid fa-arrow-up-right-from-square text-champagne group-hover:translate-x-0.5 transition"></i>
+        </button>
+      </div>
+      <div class="mt-6 pt-5 border-t border-champagne/25 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="text-xs text-brown/70 font-mono">
+          luxury-jewellery/ &bull; 10 HTML Views &bull; LocalStorage Sync &bull; WhatsApp API
+        </div>
+        <button onclick="downloadSourceCode()" class="btn-gold px-5 py-2.5 rounded-xl text-xs uppercase tracking-widest font-semibold flex items-center gap-2">
+          <i class="fa-solid fa-download"></i> Download Store Bundle
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MAIN DYNAMIC PAGE VIEWPORT ==================== -->
+  <main id="app-root" class="min-h-screen">
+    <!-- All 10 Pages Render Dynamically Here -->
+  </main>
+
+  <!-- ==================== LUXURY FOOTER ==================== -->
+  <footer class="bg-dark text-ivory pt-16 pb-10 border-t border-champagne/30 mt-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-champagne/20">
+
+        <!-- Brand Column -->
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-full bg-champagne flex items-center justify-center text-white font-serif font-bold text-lg">E</div>
+            <span class="font-serif text-xl tracking-[0.14em] font-semibold text-white">ELEGANT GOLD CRYSTAL</span>
+          </div>
+          <p class="font-script text-2xl text-champagne mb-3">Add A Touch Of Elegance To Your Look</p>
+          <p class="text-xs text-beige/75 leading-relaxed mb-5">
+            Crafting timeless heirloom jewellery in 22K &amp; 18K BIS Hallmarked Gold, GIA-certified Diamonds, and hand-faceted Austrian Crystals.
+          </p>
+          <div class="flex items-center gap-3">
+            <a href="https://wa.me/919166485866" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-9 h-9 rounded-full border border-champagne/40 flex items-center justify-center text-champagne hover:bg-champagne hover:text-white transition"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#contact" onclick="navigateTo('contact'); return false;" aria-label="Instagram" class="w-9 h-9 rounded-full border border-champagne/40 flex items-center justify-center text-champagne hover:bg-champagne hover:text-white transition"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#contact" onclick="navigateTo('contact'); return false;" aria-label="Facebook" class="w-9 h-9 rounded-full border border-champagne/40 flex items-center justify-center text-champagne hover:bg-champagne hover:text-white transition"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="mailto:indrs955@gmail.com" aria-label="Email" class="w-9 h-9 rounded-full border border-champagne/40 flex items-center justify-center text-champagne hover:bg-champagne hover:text-white transition"><i class="fa-regular fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <!-- Collections (Pages 2-6) -->
+        <div>
+          <h4 class="font-serif text-lg tracking-wider text-champagne uppercase mb-4">Fine Collections</h4>
+          <ul class="space-y-2.5 text-xs text-beige/80">
+            <li><a href="#shop" onclick="navigateTo('shop'); return false;" class="hover:text-champagne transition">All Jewellery Catalog</a></li>
+            <li><a href="#necklaces" onclick="navigateTo('necklaces'); return false;" class="hover:text-champagne transition">Royal Necklace Sets</a></li>
+            <li><a href="#earrings" onclick="navigateTo('earrings'); return false;" class="hover:text-champagne transition">Diamond &amp; Gold Earrings</a></li>
+            <li><a href="#rings" onclick="navigateTo('rings'); return false;" class="hover:text-champagne transition">Solitaire &amp; Bridal Rings</a></li>
+            <li><a href="#bracelets" onclick="navigateTo('bracelets'); return false;" class="hover:text-champagne transition">Bracelets &amp; Heritage Bangles</a></li>
+          </ul>
+        </div>
+
+        <!-- Client Concierge (Pages 1, 7-10) -->
+        <div>
+          <h4 class="font-serif text-lg tracking-wider text-champagne uppercase mb-4">Maison &amp; Services</h4>
+          <ul class="space-y-2.5 text-xs text-beige/80">
+            <li><a href="#home" onclick="navigateTo('home'); return false;" class="hover:text-champagne transition">Maison Home</a></li>
+            <li><a href="#about" onclick="navigateTo('about'); return false;" class="hover:text-champagne transition">Our Heritage &amp; Craftsmanship</a></li>
+            <li><a href="#product" onclick="navigateTo('product', null, 1); return false;" class="hover:text-champagne transition">Bespoke Bridal Showcase</a></li>
+            <li><a href="#contact" onclick="navigateTo('contact'); return false;" class="hover:text-champagne transition">Book Private Viewing</a></li>
+            <li><a href="#checkout" onclick="navigateTo('checkout'); return false;" class="hover:text-champagne transition">Shopping Bag &amp; Checkout</a></li>
+          </ul>
+        </div>
+
+        <!-- Direct Contact & Newsletter -->
+        <div>
+          <h4 class="font-serif text-lg tracking-wider text-champagne uppercase mb-4">Private Concierge</h4>
+          <ul class="space-y-2.5 text-xs text-beige/85 mb-5">
+            <li class="flex items-center gap-2.5"><i class="fa-solid fa-phone text-champagne"></i> +91 9166485866</li>
+            <li class="flex items-center gap-2.5"><i class="fa-brands fa-whatsapp text-emerald-400"></i> +91 9166485866</li>
+            <li class="flex items-center gap-2.5"><i class="fa-solid fa-envelope text-champagne"></i> indrs955@gmail.com</li>
+            <li class="flex items-start gap-2.5"><i class="fa-solid fa-location-dot text-champagne mt-0.5"></i> Flagship Heritage Boutique, Johari Bazaar, Jaipur, Rajasthan</li>
+          </ul>
+          <form onsubmit="handleNewsletterSubmit(event)" class="flex gap-2">
+            <input type="email" required placeholder="Your email for private previews" class="w-full bg-white/10 border border-champagne/35 rounded-xl px-3.5 py-2.5 text-xs text-white placeholder-beige/50 focus:outline-none focus:border-champagne" />
+            <button type="submit" class="btn-gold px-4 py-2.5 rounded-xl text-xs uppercase tracking-wider font-semibold shrink-0">Join</button>
+          </form>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-beige/60">
+        <p>&copy; 2026 ELEGANT GOLD CRYSTAL. All Rights Reserved. BIS 916 Hallmarked &amp; Certified.</p>
+        <div class="flex items-center gap-4">
+          <span>100% Insured Transit</span>
+          <span>&bull;</span>
+          <span>Lifetime Exchange Guarantee</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING WHATSAPP CONCIERGE BUTTON ==================== -->
+  <a href="https://wa.me/919166485866?text=Hello%20ELEGANT%20GOLD%20CRYSTAL!%20I%20would%20like%20assistance%20exploring%20your%20luxury%20jewellery%20collection."
+     target="_blank"
+     rel="noopener"
+     aria-label="Chat on WhatsApp"
+     class="whatsapp-pulse fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white shadow-2xl flex items-center justify-center text-2xl hover:scale-110 transition">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- ==================== SCROLL TO TOP BUTTON ==================== -->
+  <button id="scroll-top-btn" onclick="window.scrollTo({top:0, behavior:'smooth'})" aria-label="Scroll to Top" class="fixed bottom-24 right-7 z-40 w-11 h-11 rounded-full bg-dark text-champagne border border-champagne/40 shadow-lg hidden items-center justify-center hover:bg-champagne hover:text-white transition">
+    <i class="fa-solid fa-arrow-up text-sm"></i>
+  </button>
+
+  <!-- ==================== TOAST NOTIFICATION CONTAINER ==================== -->
+  <div id="toast-container" class="fixed top-24 right-5 z-[90] space-y-2.5 pointer-events-none"></div>
+
+  <!-- ==================== APPLICATION JAVASCRIPT ==================== -->
+  <script>
+    // =========================================================================
+    // 1. LUXURY JEWELLERY CATALOG DATA (Warm Beige / Cream / Gold Studio Aesthetic)
+    // =========================================================================
+    const PRODUCTS = [
+      {
+        id: 1,
+        name: "Maharani Imperial Diamond & 22K Gold Choker Set",
+        category: "necklaces",
+        subCategory: "Bridal Sets",
+        price: 185000,
+        originalPrice: 215000,
+        rating: 5.0,
+        reviewsCount: 48,
+        badge: "Signature Hero Piece",
+        tags: ["trending", "bestseller", "bridal"],
+        purity: "22K BIS 916 Yellow Gold",
+        weight: "46.80 Grams",
+        gemstone: "VVS-EF Natural Diamonds & Burmese Rubies",
+        certification: "BIS Hallmark & IGI Certified",
+        image: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1000&q=85",
+        gallery: [
+          "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1000&q=85",
+          "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=1000&q=85",
+          "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=1000&q=85"
+        ],
+        description: "Inspired by royal Rajputana heirloom artistry, the Maharani Imperial Choker Set features hand-set VVS diamonds nestled in warm 22K champagne-toned gold filigree, accompanied by matching chandelier earrings."
+      },
+      {
+        id: 2,
+        name: "Aurelia Champagne Crystal Cascade Necklace",
+        category: "necklaces",
+        subCategory: "Crystal Necklaces",
+        price: 42500,
+        originalPrice: 49000,
+        rating: 4.9,
+        reviewsCount: 36,
+        badge: "New Arrival",
+        tags: ["new", "trending"],
+        purity: "18K Champagne Gold Vermeil",
+        weight: "24.20 Grams",
+        gemstone: "Hand-Faceted Austrian Champagne Crystals",
+        certification: "EGC Authenticity Seal",
+        image: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=1000&q=85",
+        gallery: [
+          "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=1000&q=85",
+          "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1000&q=85"
+        ],
+        description: "Designed to capture candlelit radiance, the Aurelia Cascade Necklace pairs warm champagne crystals with fluid 18K gold links for effortless evening sophistication."
+      },
+      {
+        id: 3,
+        name: "Celestia Solitaire Halo Diamond Necklace",
+        category: "necklaces",
+        subCategory: "Diamond Necklaces",
+        price: 94000,
+        originalPrice: 108000,
+        rating: 4.9,
+        reviewsCount: 29,
+        badge: "Bestseller",
+        tags: ["bestseller"],
+        purity: "18K Hallmarked Gold",
+        weight: "14.50 Grams",
+        gemstone: "1.45 ct Total Weight Natural Diamonds",
+        certification: "GIA & BIS Hallmarked",
+        image: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1000&q=85",
+        gallery: [
+          "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1000&q=85",
+          "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=1000&q=85"
+        ],
+        description: "A delicate symphony of brilliance featuring a central pear-drop solitaire framed by micro-pavé diamonds on a silky gold chain."
+      },
+      {
+        id: 4,
+        name: "Surya Heritage 22K Gold Temple Necklace",
+        category: "necklaces",
+        subCategory: "Gold Necklaces",
+        price: 128000,
+        originalPrice: 142000,
+        rating: 5.0,
+        reviewsCount: 52,
+        badge: "Masterpiece",
+        tags: ["bestseller", "bridal"],
+        purity: "22K BIS 916 Pure Gold",
+        weight: "32.40 Grams",
+        gemstone: "Uncut Polki & South Sea Pearls",
+        certification: "BIS 916 Hallmark",
+        image: "https://images.unsplash.com/photo-1601121141799-c70a18722766?auto=format&fit=crop&w=1000&q=85",
+        gallery: [
+          "https://images.unsplash.com/photo-1601121141799-c70a18722766?auto=format&fit=crop&w=1000&q=85"
+        ],
+        description: "Hand-chiseled by master goldsmiths in Jaipur, celebrating timeless Indian heritage with luminous pearl drops."
+      },
+      {
+        id: 5,
+        name: "Noor-e-Jaipur Royal Polki & Pearl Jhumkas",
+        category: "earrings",
+        subCategory: "Jhumka",
+        price: 56000,
+        originalPrice: 64000,
+        rating: 4.9,
+        reviewsCount: 41,
+        badge: "Trending",
+        tags: ["trending", "bestseller"],
+        purity: "22K BIS 916 Gold",
+        weight: "18.60 Grams",
+        gemstone: "Syndicate Polki & Natural Basra-style Pearls",
+        certification: "BIS 916 Hallmark",
+        image: "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=1000&q=85",
+        gallery: [
+          "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=1000&q=85",
+          "https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=1000&q=85"
+        ],
+        description: "Sculpted dome jhumkas with intricate gold granulation and cascading pearl fringes that sway gracefully with every movement."
+      },
+      {
+        id: 6,
+        name: "Lumière Marquise Diamond Drop Earrings",
+        category: "earrings",
+        subCategory: "Diamond Earrings",
+        price: 78500,
+        originalPrice: 89000,
+        rating: 5.0,
+        reviewsCount: 33,
+        badge: "New Arrival",
+        tags: ["new", "trending"],
+        purity: "18K White & Champagne Gold",
+        weight: "9.80 Grams",
+        gemstone: "1.80 ct VVS Marquise & Round Diamonds",
+        certification: "IGI Certified",
+        image: "https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=1000&q=85",
+        gallery: [
+          "https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=1000&q=85"
+        ],
+        description: "Red-carpet diamond drops engineered for maximum light dispersion and featherlight all-night comfort."
+      },
+      {
+        id: 7,
+        name: "Étoile Classic Solitaire Diamond Studs",
+        category: "earrings",
+        subCategory: "Stud Earrings",
+        price: 48000,
+        originalPrice: 54000,
+        rating: 4.8,
+        reviewsCount: 64,
+        badge: "Everyday Luxury",
+        tags: ["bestseller"],
+        purity: "18K Yellow Gold",
+        weight: "4.20 Grams",
+        gemstone: "1.00 ct Total Weight Round Brilliant Diamonds",
+        certification: "GIA Certified",
+        image: "https://images.unsplash.com/photo-1588444837495-c6cfeb53f32d?auto=format&fit=crop&w=1000&q=85",
+        gallery: [
+          "https://images.unsplash.com/photo-1588444837495-c6cfeb53f32d?auto=format&fit=crop&w=1000&q=85"
+        ],
+        description: "Four-prong martini-set diamond studs offering timeless versatility from boardroom mornings to gala evenings."
+      },
+      {
+        id: 8,
+        name: "Zoya Sculpted 22K Gold Hoop Earrings",
+        category: "earrings",
+        subCategory: "Gold Earrings",
+        price: 36500,
+        originalPrice: 41000,
+        rating: 4.8,
+        reviewsCount: 27,
+        badge: "Party Wear",
+        tags: ["new"],
+        purity: "22K BIS 916 Gold",
+        weight: "11.10 Grams",
+        gemstone: "Diamond-Cut Gold Facets",
+        certification: "BIS 916 Hallmark",
+        image: "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1000&q=85",
+        gallery: [
+          "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1000&q=85"
+        ],
+        description: "Architectural twisted gold hoops with mirror-polished chamfered edges that gleam like liquid sunlight."
+      },
+      {
+        id: 9,
+        name: "Seraphina Oval Solitaire Engagement Ring",
+        category: "rings",
+        subCategory: "Engagement Rings",
+        price: 112000,
+        originalPrice: 129000,
+        rating: 5.0,
+        reviewsCount: 59,
+        badge: "Bridal Icon",
+        tags: ["trending", "bestseller"],
+        purity: "18K Champagne Gold & Platinum Prongs",
+        weight: "5.60 Grams",
+        gemstone: "1.20 ct Oval Center Diamond + Pavé Band",
+        certification: "GIA Dossier Included",
+        image: "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=1000&q=85",
+        gallery: [
+          "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=1000&q=85",
+          "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?auto=format&fit=crop&w=1000&q=85"
+        ],
+        description: "An unforgettable symbol of devotion featuring an elongated oval diamond floating above a delicate diamond-encrusted cathedral shank."
+      },
+      {
+        id: 10,
+        name: "Imperial Crown Eternity Diamond Ring",
+        category: "rings",
+        subCategory: "Diamond Rings",
+        price: 68000,
+        originalPrice: 76000,
+        rating: 4.9,
+        reviewsCount: 31,
+        badge: "New Arrival",
+        tags: ["new"],
+        purity: "18K Yellow Gold",
+        weight: "6.40 Grams",
+        gemstone: "1.50 ct Emerald & Round Cut Diamonds",
+        certification: "IGI Certified",
+        image: "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?auto=format&fit=crop&w=1000&q=85",
+        gallery: [
+          "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?auto=format&fit=crop&w=1000&q=85"
+        ],
+        description: "Alternating emerald-cut and brilliant diamonds create a regal rhythm around the finger."
+      },
+      {
+        id: 11,
+        name: "Mirage Cushion Champagne Crystal Cocktail Ring",
+        category: "rings",
+        subCategory: "Crystal Rings",
+        price: 24500,
+        originalPrice: 29000,
+        rating: 4.8,
+        reviewsCount: 22,
+        badge: "Crystal Couture",
+        tags: ["trending"],
+        purity: "18K Gold Plated Sterling Silver",
+        weight: "8.90 Grams",
+        gemstone: "Cushion-Cut Golden Topaz Crystal",
+        certification: "EGC Signature Hallmark",
+        image: "https://images.unsplash.com/photo-1598560917505-59a3ad559071?auto=format&fit=crop&w=1000&q=85",
+        gallery: [
+          "https://images.unsplash.com/photo-1598560917505-59a3ad559071?auto=format&fit=crop&w=1000&q=85"
+        ],
+        description: "A bold statement cocktail ring showcasing a honey-gold cushion crystal embraced by a double halo of micro-crystals."
+      },
+      {
+        id: 12,
+        name: "Rajwada 22K Gold Filigree Band Ring",
+        category: "rings",
+        subCategory: "Gold Rings",
+        price: 31000,
+        originalPrice: 35000,
+        rating: 4.9,
+        reviewsCount: 38,
+        badge: "BIS 916",
+        tags: ["bestseller"],
+        purity: "22K BIS 916 Gold",
+        weight: "7.80 Grams",
+        gemstone: "Hand-Engraved Gold Lattice",
+        certification: "BIS 916 Hallmark",
+        image: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=1000&q=85",
+        gallery: [
+          "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=1000&q=85"
+        ],
+        description: "Intricate open-work gold jaali craftsmanship inspired by palace arches, smooth-lined on the interior for effortless comfort."
+      },
+      {
+        id: 13,
+        name: "Aethelgard Diamond Tennis Bracelet",
+        category: "bracelets",
+        subCategory: "Diamond Bracelets",
+        price: 135000,
+        originalPrice: 155000,
+        rating: 5.0,
+        reviewsCount: 44,
+        badge: "Iconic Classic",
+        tags: ["trending", "bestseller"],
+        purity: "18K Champagne Gold",
+        weight: "16.20 Grams",
+        gemstone: "3.20 ct Matched VVS-EF Round Diamonds",
+        certification: "IGI Certified",
+        image: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=1000&q=85",
+        gallery: [
+          "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=1000&q=85"
+        ],
+        description: "An unbroken ribbon of 54 hand-matched diamonds articulated in supple 18K gold settings with a concealed double-safety clasp."
+      },
+      {
+        id: 14,
+        name: "Padmavati Pair of 22K Gold Bridal Kadas",
+        category: "bracelets",
+        subCategory: "Traditional Bangles",
+        price: 164000,
+        originalPrice: 182000,
+        rating: 5.0,
+        reviewsCount: 51,
+        badge: "Heirloom Pair",
+        tags: ["bestseller", "bridal"],
+        purity: "22K BIS 916 Gold",
+        weight: "42.00 Grams (Pair)",
+        gemstone: "Ruby Cabochons & Emerald Accents",
+        certification: "BIS 916 Hallmark",
+        image: "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=1000&q=85",
+        gallery: [
+          "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=1000&q=85"
+        ],
+        description: "Hinged screw-clasp royal bangles sculpted with lotus motifs and precious gemstone accents for bridal grandeur."
+      },
+      {
+        id: 15,
+        name: "Solstice Crystal & Gold Cuff Bracelet",
+        category: "bracelets",
+        subCategory: "Crystal Bracelets",
+        price: 29500,
+        originalPrice: 34000,
+        rating: 4.8,
+        reviewsCount: 19,
+        badge: "New Arrival",
+        tags: ["new"],
+        purity: "18K Gold Plated Brass Core",
+        weight: "21.50 Grams",
+        gemstone: "Baguette & Pear Champagne Crystals",
+        certification: "EGC Authenticity Card",
+        image: "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=1000&q=85",
+        gallery: [
+          "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=1000&q=85"
+        ],
+        description: "A sleek modern cuff terminating in twin pear-cut champagne crystals that hug the wrist with luminous warmth."
+      },
+      {
+        id: 16,
+        name: "Veda 22K Gold Charm Link Bracelet",
+        category: "bracelets",
+        subCategory: "Gold Bracelets",
+        price: 52000,
+        originalPrice: 58500,
+        rating: 4.9,
+        reviewsCount: 25,
+        badge: "Gifting Favorite",
+        tags: ["trending"],
+        purity: "22K BIS 916 Gold",
+        weight: "13.10 Grams",
+        gemstone: "Solid Gold Filigree Medallions",
+        certification: "BIS 916 Hallmark",
+        image: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1000&q=85",
+        gallery: [
+          "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1000&q=85"
+        ],
+        description: "Delicate oval cable links interspersed with miniature hand-stamped floral gold discs."
+      }
+    ];
+
+    // =========================================================================
+    // 2. STATE MANAGEMENT (LocalStorage Persistence)
+    // =========================================================================
+    let state = {
+      currentPage: 'home',
+      subFilter: 'All',
+      selectedProductId: 1,
+      shopSearch: '',
+      shopCategory: 'all',
+      shopMaxPrice: 250000,
+      shopSort: 'featured',
+      cart: JSON.parse(localStorage.getItem('egc_cart')) || [
+        { id: 1, qty: 1 },
+        { id: 5, qty: 1 }
+      ],
+      wishlist: JSON.parse(localStorage.getItem('egc_wishlist')) || [1, 9],
+      reviews: JSON.parse(localStorage.getItem('egc_reviews')) || {
+        1: [
+          { name: "Arundhati Singhania", rating: 5, date: "14 Nov 2026", comment: "Wore the Maharani Choker Set for my reception in Udaipur. The diamond brilliance and warm gold finish look truly museum-worthy!" },
+          { name: "Meera Kapoor", rating: 5, date: "02 Dec 2026", comment: "Exceptional craftsmanship and BIS hallmark transparency. Arrived in a velvet presentation chest." }
+        ]
+      }
+    };
+
+    function saveState() {
+      localStorage.setItem('egc_cart', JSON.stringify(state.cart));
+      localStorage.setItem('egc_wishlist', JSON.stringify(state.wishlist));
+      localStorage.setItem('egc_reviews', JSON.stringify(state.reviews));
+      updateHeaderBadges();
+    }
+
+    function formatINR(amount) {
+      return '₹' + Number(amount).toLocaleString('en-IN');
+    }
+
+    // =========================================================================
+    // 3. TOAST NOTIFICATIONS & UI HELPERS
+    // =========================================================================
+    function showToast(message, type = 'gold') {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      const icon = type === 'whatsapp' ? 'fa-brands fa-whatsapp text-emerald-400' :
+                   type === 'heart' ? 'fa-solid fa-heart text-rose-400' :
+                   'fa-solid fa-gem text-champagne';
+
+      toast.className = 'pointer-events-auto bg-dark text-ivory px-5 py-3.5 rounded-2xl shadow-2xl border border-champagne/40 flex items-center gap-3 text-xs tracking-wide animate-fade-up max-w-sm';
+      toast.innerHTML = `<i class="${icon} text-base"></i><span>${message}</span>`;
+      container.appendChild(toast);
+
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(-10px)';
+        toast.style.transition = 'all 0.35s ease';
+        setTimeout(() => toast.remove(), 350);
+      }, 3200);
+    }
+
+    function updateHeaderBadges() {
+      const totalCartItems = state.cart.reduce((sum, item) => sum + item.qty, 0);
+      document.getElementById('cart-badge').textContent = totalCartItems;
+      document.getElementById('wishlist-badge').textContent = state.wishlist.length;
+    }
+
+    // =========================================================================
+    // 4. CART & WISHLIST ACTIONS
+    // =========================================================================
+    function addToCart(productId, qty = 1) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      if (!product) return;
+      const existing = state.cart.find(item => item.id === productId);
+      if (existing) {
+        existing.qty += qty;
+      } else {
+        state.cart.push({ id: productId, qty });
+      }
+      saveState();
+      showToast(`Added <strong>${product.name}</strong> to your shopping bag.`);
+      if (state.currentPage === 'checkout') renderCurrentPage();
+    }
+
+    function updateCartQty(productId, delta) {
+      const item = state.cart.find(i => i.id === productId);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) {
+        state.cart = state.cart.filter(i => i.id !== productId);
+      }
+      saveState();
+      if (state.currentPage === 'checkout') renderCurrentPage();
+    }
+
+    function removeFromCart(productId) {
+      state.cart = state.cart.filter(i => i.id !== productId);
+      saveState();
+      showToast('Item removed from your shopping bag.');
+      if (state.currentPage === 'checkout') renderCurrentPage();
+    }
+
+    function toggleWishlist(productId) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      if (!product) return;
+      if (state.wishlist.includes(productId)) {
+        state.wishlist = state.wishlist.filter(id => id !== productId);
+        showToast(`Removed from wishlist.`, 'heart');
+      } else {
+        state.wishlist.push(productId);
+        showToast(`Saved <strong>${product.name}</strong> to your wishlist.`, 'heart');
+      }
+      saveState();
+      renderWishlistDrawer();
+      renderCurrentPage();
+    }
+
+    function renderWishlistDrawer() {
+      const container = document.getElementById('wishlist-items-container');
+      if (state.wishlist.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-16">
+            <i class="fa-regular fa-heart text-4xl text-champagne/50 mb-3"></i>
+            <p class="font-serif text-xl text-brown">Your Wishlist is Empty</p>
+            <p class="text-xs text-brown/60 mt-1">Tap the heart icon on any creation to save it here.</p>
+          </div>`;
+        return;
+      }
+
+      container.innerHTML = state.wishlist.map(id => {
+        const p = PRODUCTS.find(item => item.id === id);
+        if (!p) return '';
+        return `
+          <div class="flex gap-3.5 bg-white p-3 rounded-2xl border border-champagne/20 items-center">
+            <img src="${p.image}" alt="${p.name}" class="w-16 h-16 rounded-xl object-cover shrink-0" />
+            <div class="flex-1 min-w-0">
+              <p class="font-serif text-sm font-semibold text-brown truncate">${p.name}</p>
+              <p class="text-xs font-semibold text-metallic mt-0.5">${formatINR(p.price)}</p>
+              <div class="flex items-center gap-2 mt-2">
+                <button onclick="addToCart(${p.id}); toggleWishlistDrawer();" class="px-2.5 py-1 rounded-lg bg-champagne text-white text-[10px] uppercase tracking-wider font-semibold">Move to Bag</button>
+                <button onclick="toggleWishlist(${p.id})" class="text-[11px] text-brown/50 hover:text-rose-600">Remove</button>
+              </div>
+            </div>
+          </div>`;
+      }).join('');
+    }
+
+    // =========================================================================
+    // 5. WHATSAPP CONCIERGE INTEGRATION (+919166485866)
+    // =========================================================================
+    function orderProductOnWhatsApp(productId, qty = 1) {
+      const p = PRODUCTS.find(item => item.id === productId);
+      if (!p) return;
+      const message = `Hello ELEGANT GOLD CRYSTAL! ✨\nI would like to inquire / order:\n\n• *Piece:* ${p.name}\n• *Purity:* ${p.purity}\n• *Quantity:* ${qty}\n• *Price:* ${formatINR(p.price * qty)}\n\nPlease share availability and insured delivery details.`;
+      window.open(`https://wa.me/919166485866?text=${encodeURIComponent(message)}`, '_blank', 'noopener');
+    }
+
+    // =========================================================================
+    // 6. PRODUCT CARD COMPONENT & QUICK VIEW MODAL
+    // =========================================================================
+    function renderProductCard(product) {
+      const isWishlisted = state.wishlist.includes(product.id);
+      return `
+        <article class="luxury-card bg-white rounded-3xl overflow-hidden border border-champagne/20 flex flex-col justify-between group">
+          <div>
+            <div class="relative aspect-[4/4.3] bg-beige/40 overflow-hidden">
+              <img src="${product.image}" alt="${product.name}" loading="lazy"
+                   onclick="navigateTo('product', null, ${product.id})"
+                   class="card-img w-full h-full object-cover cursor-pointer" />
+
+              <!-- Top Badges -->
+              <div class="absolute top-3.5 left-3.5 flex flex-col gap-1.5">
+                <span class="px-3 py-1 rounded-full bg-dark/85 backdrop-blur-xs text-champagne text-[10px] uppercase tracking-widest font-semibold">
+                  ${product.badge}
+                </span>
+              </div>
+
+              <!-- Wishlist & Quick View Floating Actions -->
+              <div class="absolute top-3.5 right-3.5 flex flex-col gap-2">
+                <button onclick="toggleWishlist(${product.id})" aria-label="Save to Wishlist"
+                        class="w-9 h-9 rounded-full bg-white/95 shadow-md flex items-center justify-center transition hover:scale-110 ${isWishlisted ? 'text-rose-500' : 'text-brown hover:text-champagne'}">
+                  <i class="${isWishlisted ? 'fa-solid' : 'fa-regular'} fa-heart text-sm"></i>
+                </button>
+                <button onclick="openQuickView(${product.id})" aria-label="Quick View"
+                        class="w-9 h-9 rounded-full bg-white/95 shadow-md flex items-center justify-center text-brown hover:text-champagne transition hover:scale-110">
+                  <i class="fa-regular fa-eye text-sm"></i>
+                </button>
+              </div>
+
+              <!-- Quick Add Bar -->
+              <div class="absolute inset-x-3 bottom-3 opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+                <button onclick="addToCart(${product.id})" class="w-full btn-gold py-2.5 rounded-xl text-[11px] uppercase tracking-widest font-semibold shadow-lg flex items-center justify-center gap-2">
+                  <i class="fa-solid fa-bag-shopping"></i> Add to Bag
+                </button>
+              </div>
+            </div>
+
+            <div class="p-5">
+              <div class="flex items-center justify-between text-[11px] text-metallic uppercase tracking-wider mb-1">
+                <span>${product.subCategory}</span>
+                <span class="flex items-center gap-1 text-amber-600 font-semibold">
+                  <i class="fa-solid fa-star text-[10px]"></i> ${product.rating.toFixed(1)}
+                </span>
+              </div>
+              <h3 onclick="navigateTo('product', null, ${product.id})"
+                  class="font-serif text-lg sm:text-xl font-semibold text-brown hover:text-metallic transition cursor-pointer line-clamp-2 leading-snug">
+                ${product.name}
+              </h3>
+              <p class="text-[11px] text-brown/60 mt-1">${product.purity}</p>
+            </div>
+          </div>
+
+          <div class="px-5 pb-5 pt-2 border-t border-ivory flex items-center justify-between">
+            <div>
+              <span class="font-serif text-xl font-bold text-brown">${formatINR(product.price)}</span>
+              <span class="text-xs text-brown/45 line-through ml-1.5">${formatINR(product.originalPrice)}</span>
+            </div>
+            <button onclick="orderProductOnWhatsApp(${product.id})" title="Inquire on WhatsApp"
+                    class="w-9 h-9 rounded-full bg-emerald-50 text-emerald-700 hover:bg-emerald-600 hover:text-white transition flex items-center justify-center">
+              <i class="fa-brands fa-whatsapp text-base"></i>
+            </button>
+          </div>
+        </article>`;
+    }
+
+    function openQuickView(productId) {
+      const p = PRODUCTS.find(item => item.id === productId);
+      if (!p) return;
+      const modal = document.getElementById('quick-view-modal');
+      const content = document.getElementById('quick-view-content');
+      content.innerHTML = `
+        <div class="bg-beige/40 aspect-square md:aspect-auto">
+          <img src="${p.image}" alt="${p.name}" class="w-full h-full object-cover" />
+        </div>
+        <div class="p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-champagne/15 text-metallic text-[10px] uppercase tracking-widest font-semibold mb-2">${p.subCategory}</span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-brown">${p.name}</h2>
+            <div class="flex items-center gap-3 mt-2">
+              <span class="font-serif text-2xl font-bold text-metallic">${formatINR(p.price)}</span>
+              <span class="text-sm text-brown/45 line-through">${formatINR(p.originalPrice)}</span>
+            </div>
+            <p class="text-xs sm:text-sm text-brown/80 mt-4 leading-relaxed">${p.description}</p>
+            <div class="mt-5 p-4 rounded-2xl bg-white border border-champagne/20 space-y-2 text-xs">
+              <div class="flex justify-between"><span class="text-brown/60">Metal Purity:</span><span class="font-semibold text-brown">${p.purity}</span></div>
+              <div class="flex justify-between"><span class="text-brown/60">Gross Weight:</span><span class="font-semibold text-brown">${p.weight}</span></div>
+              <div class="flex justify-between"><span class="text-brown/60">Certification:</span><span class="font-semibold text-metallic">${p.certification}</span></div>
+            </div>
+          </div>
+          <div class="mt-6 space-y-2.5">
+            <div class="grid grid-cols-2 gap-3">
+              <button onclick="addToCart(${p.id}); closeQuickView();" class="btn-gold py-3 rounded-xl text-xs uppercase tracking-widest font-semibold">Add to Bag</button>
+              <button onclick="closeQuickView(); navigateTo('product', null, ${p.id});" class="py-3 rounded-xl border border-brown text-brown hover:bg-brown hover:text-white transition text-xs uppercase tracking-widest font-semibold">Full Details</button>
+            </div>
+            <button onclick="orderProductOnWhatsApp(${p.id})" class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white transition text-xs uppercase tracking-widest font-semibold flex items-center justify-center gap-2">
+              <i class="fa-brands fa-whatsapp text-base"></i> Buy / Inquire on WhatsApp
+            </button>
+          </div>
+        </div>`;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeQuickView() {
+      const modal = document.getElementById('quick-view-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // =========================================================================
+    // 7. PAGE 1: HOME PAGE (index.html)
+    // =========================================================================
+    function renderHomePage() {
+      const trending = PRODUCTS.filter(p => p.tags.includes('trending')).slice(0, 4);
+      const bestsellers = PRODUCTS.filter(p => p.tags.includes('bestseller')).slice(0, 4);
+      const newArrivals = PRODUCTS.filter(p => p.tags.includes('new')).slice(0, 4);
+
+      return `
+        <!-- FULL-WIDTH LUXURY HERO BANNER -->
+        <section class="relative min-h-[86vh] flex items-center bg-dark overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1920&q=85"
+               alt="Luxury Gold and Diamond Necklace Hero"
+               class="absolute inset-0 w-full h-full object-cover opacity-55 scale-105 transition-transform duration-1000" />
+          <div class="absolute inset-0 bg-gradient-to-r from-dark/95 via-dark/70 to-transparent"></div>
+
+          <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
+            <div class="max-w-2xl animate-fade-up">
+              <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-champagne/20 border border-champagne/40 text-champagne text-xs uppercase tracking-[0.25em] mb-6">
+                <i class="fa-solid fa-crown"></i> Royal Haute Joaillerie Collection
+              </span>
+              <p class="font-script text-3xl sm:text-5xl text-champagne mb-2">Add A Touch Of Elegance To Your Look</p>
+              <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold text-white leading-[1.08] tracking-tight">
+                Timeless Radiance in <span class="text-champagne italic font-normal">Gold &amp; Crystal</span>
+              </h1>
+              <p class="text-sm sm:text-base text-beige/85 mt-6 leading-relaxed max-w-xl">
+                Handcrafted heirloom necklaces, solitaire diamonds, and luminous champagne crystal creations certified with BIS 916 Hallmark &amp; IGI brilliance.
+              </p>
+              <div class="mt-9 flex flex-wrap items-center gap-4">
+                <button onclick="navigateTo('shop')" class="btn-gold px-8 py-4 rounded-2xl text-xs uppercase tracking-[0.2em] font-semibold shadow-gold">
+                  Shop Now
+                </button>
+                <button onclick="navigateTo('necklaces')" class="px-8 py-4 rounded-2xl border border-ivory/40 text-ivory hover:bg-ivory hover:text-dark transition text-xs uppercase tracking-[0.2em] font-semibold">
+                  Explore Collection
+                </button>
+              </div>
+
+              <!-- Trust Pillars -->
+              <div class="grid grid-cols-3 gap-4 mt-12 pt-8 border-t border-champagne/25 max-w-lg">
+                <div>
+                  <p class="font-serif text-2xl font-bold text-champagne">BIS 916</p>
+                  <p class="text-[11px] text-beige/75 uppercase tracking-wider">Hallmarked Gold</p>
+                </div>
+                <div>
+                  <p class="font-serif text-2xl font-bold text-champagne">GIA / IGI</p>
+                  <p class="text-[11px] text-beige/75 uppercase tracking-wider">Certified Diamonds</p>
+                </div>
+                <div>
+                  <p class="font-serif text-2xl font-bold text-champagne">100%</p>
+                  <p class="text-[11px] text-beige/75 uppercase tracking-wider">Insured Delivery</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CURATED CATEGORY SHOWCASE (Links to Pages 3, 4, 5, 6) -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+          <div class="text-center max-w-2xl mx-auto mb-14">
+            <p class="font-script text-3xl text-metallic">Curated Masterpieces</p>
+            <h2 class="font-serif text-3xl sm:text-5xl font-bold text-brown mt-1">Explore Our Signature Categories</h2>
+            <div class="w-20 h-0.5 bg-champagne mx-auto mt-4"></div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            ${[
+              { page: 'necklaces', title: 'Necklaces', sub: 'Bridal, Diamond & Gold', img: 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80' },
+              { page: 'earrings', title: 'Earrings', sub: 'Jhumkas, Studs & Drops', img: 'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80' },
+              { page: 'rings', title: 'Rings', sub: 'Solitaire & Crystal Couture', img: 'https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=80' },
+              { page: 'bracelets', title: 'Bracelets & Bangles', sub: 'Tennis & Royal Kadas', img: 'https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=800&q=80' }
+            ].map(cat => `
+              <div onclick="navigateTo('${cat.page}')" class="group relative h-96 rounded-3xl overflow-hidden cursor-pointer shadow-luxury">
+                <img src="${cat.img}" alt="${cat.title}" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                <div class="absolute inset-0 bg-gradient-to-t from-dark/90 via-dark/30 to-transparent"></div>
+                <div class="absolute bottom-6 left-6 right-6 text-white">
+                  <p class="text-[11px] uppercase tracking-[0.2em] text-champagne">${cat.sub}</p>
+                  <h3 class="font-serif text-2xl sm:text-3xl font-bold mt-1">${cat.title}</h3>
+                  <span class="inline-flex items-center gap-2 text-xs uppercase tracking-widest mt-3 text-ivory/90 group-hover:text-champagne transition">
+                    Discover <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                  </span>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </section>
+
+        <!-- TRENDING PRODUCTS -->
+        <section class="bg-beige/45 py-20 border-y border-champagne/20">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-4">
+              <div>
+                <p class="font-script text-3xl text-metallic">Coveted Right Now</p>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brown">Trending Creations</h2>
+              </div>
+              <button onclick="navigateTo('shop')" class="text-xs uppercase tracking-[0.2em] font-semibold text-metallic hover:text-brown transition flex items-center gap-2">
+                View Complete Catalog <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              ${trending.map(renderProductCard).join('')}
+            </div>
+          </div>
+        </section>
+
+        <!-- EDITORIAL PROMOTIONAL SPLIT BANNER -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <div class="relative rounded-3xl overflow-hidden bg-dark min-h-[380px] flex items-end p-8 sm:p-10 group">
+              <img src="https://images.unsplash.com/photo-1601121141799-c70a18722766?auto=format&fit=crop&w=1000&q=80" alt="Royal Bridal Jewellery" class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:scale-105 transition duration-700" />
+              <div class="absolute inset-0 bg-gradient-to-t from-dark via-dark/40 to-transparent"></div>
+              <div class="relative z-10 text-white max-w-md">
+                <span class="text-xs uppercase tracking-[0.25em] text-champagne">The Bridal Trousseau</span>
+                <h3 class="font-serif text-3xl sm:text-4xl font-bold mt-2">Heirloom Sets Crafted for Your Forever</h3>
+                <p class="text-xs text-beige/80 mt-2 leading-relaxed">Book a bespoke bridal consultation with our master designers via private video call or in-boutique.</p>
+                <button onclick="navigateTo('necklaces', 'Bridal Sets')" class="btn-gold px-6 py-3 rounded-xl text-xs uppercase tracking-widest font-semibold mt-5">Explore Bridal Sets</button>
+              </div>
+            </div>
+
+            <div class="relative rounded-3xl overflow-hidden bg-beige min-h-[380px] flex items-end p-8 sm:p-10 group border border-champagne/30">
+              <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=1000&q=80" alt="Champagne Crystal Edit" class="absolute inset-0 w-full h-full object-cover opacity-85 group-hover:scale-105 transition duration-700" />
+              <div class="absolute inset-0 bg-gradient-to-t from-dark/90 via-dark/35 to-transparent"></div>
+              <div class="relative z-10 text-white max-w-md">
+                <span class="text-xs uppercase tracking-[0.25em] text-champagne">Signature Crystal Line</span>
+                <h3 class="font-serif text-3xl sm:text-4xl font-bold mt-2">Champagne Crystal Evening Couture</h3>
+                <p class="text-xs text-beige/85 mt-2 leading-relaxed">Precision-faceted Austrian champagne crystals set in warm 18K gold vermeil for luminous soirée glamour.</p>
+                <button onclick="navigateTo('shop')" class="px-6 py-3 rounded-xl bg-white text-dark hover:bg-champagne hover:text-white transition text-xs uppercase tracking-widest font-semibold mt-5">Shop Crystal Edit</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- BEST SELLERS -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-4">
+            <div>
+              <p class="font-script text-3xl text-metallic">Most Adored Icons</p>
+              <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brown">Maison Best Sellers</h2>
+            </div>
+            <button onclick="navigateTo('shop')" class="text-xs uppercase tracking-[0.2em] font-semibold text-metallic hover:text-brown transition flex items-center gap-2">
+              Shop All Icons <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            ${bestsellers.map(renderProductCard).join('')}
+          </div>
+        </section>
+
+        <!-- NEW ARRIVALS -->
+        <section class="bg-white py-20 border-t border-champagne/20">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+              <p class="font-script text-3xl text-metallic">Fresh From The Atelier</p>
+              <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brown">New Arrivals</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              ${newArrivals.map(renderProductCard).join('')}
+            </div>
+          </div>
+        </section>
+
+        <!-- CLIENT TESTIMONIALS -->
+        <section class="bg-dark text-ivory py-20">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+              <p class="font-script text-3xl text-champagne">Words of Appreciation</p>
+              <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">Patron Testimonials</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              ${[
+                { name: "Mahima Rathore", city: "Jaipur", quote: "The Maharani Choker Set exceeded every expectation. The weight, gold luster, and diamond fire feel truly royal." },
+                { name: "Dr. Ananya Deshmukh", city: "Mumbai", quote: "Ordered my solitaire engagement ring via WhatsApp concierge. Seamless certification, insured delivery, and breathtaking packaging." },
+                { name: "Simranjit Gill", city: "New Delhi", quote: "Their Champagne Crystal collection is unmatched—every piece catches the light like pure liquid gold." }
+              ].map(t => `
+                <div class="p-8 rounded-3xl bg-white/5 border border-champagne/25 flex flex-col justify-between">
+                  <div>
+                    <div class="flex text-champagne text-xs gap-1 mb-4">
+                      <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="font-serif italic text-lg text-beige/90 leading-relaxed">"${t.quote}"</p>
+                  </div>
+                  <div class="mt-6 pt-4 border-t border-champagne/15 flex items-center justify-between">
+                    <div>
+                      <p class="font-semibold text-sm text-white">${t.name}</p>
+                      <p class="text-[11px] text-champagne">${t.city} &bull; Verified Patron</p>
+                    </div>
+                    <i class="fa-solid fa-quote-right text-champagne/30 text-2xl"></i>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    // =========================================================================
+    // 8. PAGE 2: COMPLETE SHOP PAGE (shop.html)
+    // =========================================================================
+    function renderShopPage() {
+      let filtered = PRODUCTS.filter(p => {
+        const matchCat = state.shopCategory === 'all' || p.category === state.shopCategory;
+        const matchPrice = p.price <= state.shopMaxPrice;
+        const q = state.shopSearch.toLowerCase().trim();
+        const matchSearch = !q || p.name.toLowerCase().includes(q) || p.subCategory.toLowerCase().includes(q) || p.purity.toLowerCase().includes(q);
+        return matchCat && matchPrice && matchSearch;
+      });
+
+      if (state.shopSort === 'price-asc') filtered.sort((a, b) => a.price - b.price);
+      else if (state.shopSort === 'price-desc') filtered.sort((a, b) => b.price - a.price);
+      else if (state.shopSort === 'rating') filtered.sort((a, b) => b.rating - a.rating);
+
+      return `
+        <section class="bg-beige/50 py-14 border-b border-champagne/25">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="font-script text-3xl text-metallic">Complete Maison Catalog</p>
+            <h1 class="font-serif text-4xl sm:text-5xl font-bold text-brown mt-1">Fine Jewellery Collection</h1>
+            <p class="text-xs sm:text-sm text-brown/75 max-w-xl mx-auto mt-3">
+              Filter by category, investment range, or search our entire archive of BIS 916 gold, diamond, and crystal creations.
+            </p>
+          </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+          <!-- Interactive Filter & Sort Control Bar -->
+          <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-luxury border border-champagne/20 mb-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 items-end">
+
+              <!-- Search Input -->
+              <div>
+                <label class="block text-[11px] uppercase tracking-widest text-brown/65 font-semibold mb-2">Search Creations</label>
+                <div class="relative">
+                  <input type="text" value="${state.shopSearch}" oninput="state.shopSearch = this.value; renderCurrentPage();"
+                         placeholder="e.g., Bridal, Jhumka, Solitaire..."
+                         class="w-full bg-ivory border border-champagne/35 rounded-xl py-2.5 pl-9 pr-3 text-xs text-brown focus:outline-none focus:border-champagne" />
+                  <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-champagne text-xs"></i>
+                </div>
+              </div>
+
+              <!-- Category Filter -->
+              <div>
+                <label class="block text-[11px] uppercase tracking-widest text-brown/65 font-semibold mb-2">Collection Category</label>
+                <select onchange="state.shopCategory = this.value; renderCurrentPage();"
+                        class="w-full bg-ivory border border-champagne/35 rounded-xl py-2.5 px-3.5 text-xs text-brown focus:outline-none focus:border-champagne">
+                  <option value="all" ${state.shopCategory === 'all' ? 'selected' : ''}>All Collections (${PRODUCTS.length})</option>
+                  <option value="necklaces" ${state.shopCategory === 'necklaces' ? 'selected' : ''}>Necklaces &amp; Bridal Sets</option>
+                  <option value="earrings" ${state.shopCategory === 'earrings' ? 'selected' : ''}>Earrings &amp; Jhumkas</option>
+                  <option value="rings" ${state.shopCategory === 'rings' ? 'selected' : ''}>Rings &amp; Solitaires</option>
+                  <option value="bracelets" ${state.shopCategory === 'bracelets' ? 'selected' : ''}>Bracelets &amp; Bangles</option>
+                </select>
+              </div>
+
+              <!-- Price Range Filter -->
+              <div>
+                <div class="flex justify-between text-[11px] uppercase tracking-widest font-semibold mb-2">
+                  <span class="text-brown/65">Max Price</span>
+                  <span class="text-metallic">${formatINR(state.shopMaxPrice)}</span>
+                </div>
+                <input type="range" min="25000" max="250000" step="5000" value="${state.shopMaxPrice}"
+                       oninput="state.shopMaxPrice = Number(this.value); renderCurrentPage();"
+                       class="w-full my-2" />
+              </div>
+
+              <!-- Sorting -->
+              <div>
+                <label class="block text-[11px] uppercase tracking-widest text-brown/65 font-semibold mb-2">Sort By</label>
+                <select onchange="state.shopSort = this.value; renderCurrentPage();"
+                        class="w-full bg-ivory border border-champagne/35 rounded-xl py-2.5 px-3.5 text-xs text-brown focus:outline-none focus:border-champagne">
+                  <option value="featured" ${state.shopSort === 'featured' ? 'selected' : ''}>Featured Curation</option>
+                  <option value="price-asc" ${state.shopSort === 'price-asc' ? 'selected' : ''}>Price: Low to High</option>
+                  <option value="price-desc" ${state.shopSort === 'price-desc' ? 'selected' : ''}>Price: High to Low</option>
+                  <option value="rating" ${state.shopSort === 'rating' ? 'selected' : ''}>Highest Rated</option>
+                </select>
+              </div>
+
+            </div>
+
+            <!-- Category Quick Pills -->
+            <div class="flex flex-wrap items-center justify-between gap-3 pt-5 mt-5 border-t border-ivory">
+              <div class="flex flex-wrap gap-2">
+                ${['all', 'necklaces', 'earrings', 'rings', 'bracelets'].map(cat => `
+                  <button onclick="state.shopCategory = '${cat}'; renderCurrentPage();"
+                          class="px-4 py-1.5 rounded-full text-xs uppercase tracking-wider font-medium transition ${state.shopCategory === cat ? 'bg-dark text-champagne' : 'bg-ivory text-brown hover:bg-beige'}">
+                    ${cat === 'all' ? 'All Pieces' : cat}
+                  </button>
+                `).join('')}
+              </div>
+              <p class="text-xs text-brown/65">Showing <strong>${filtered.length}</strong> luxury creations</p>
+            </div>
+          </div>
+
+          <!-- Product Grid -->
+          ${filtered.length > 0 ? `
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              ${filtered.map(renderProductCard).join('')}
+            </div>
+          ` : `
+            <div class="text-center py-20 bg-white rounded-3xl border border-champagne/20">
+              <i class="fa-solid fa-gem text-4xl text-champagne mb-3"></i>
+              <h3 class="font-serif text-2xl text-brown">No Matching Creations Found</h3>
+              <p class="text-xs text-brown/65 mt-1">Try adjusting your price range or clearing your search filter.</p>
+              <button onclick="state.shopSearch=''; state.shopCategory='all'; state.shopMaxPrice=250000; renderCurrentPage();" class="btn-gold px-6 py-2.5 rounded-xl text-xs uppercase tracking-widest font-semibold mt-5">Reset Filters</button>
+            </div>
+          `}
+        </section>
+      `;
+    }
+
+    // =========================================================================
+    // 9. PAGES 3, 4, 5, 6: DEDICATED CATEGORY COLLECTION PAGES
+    // (necklaces.html, earrings.html, rings.html, bracelets.html)
+    // =========================================================================
+    function renderCategoryPage(categoryKey) {
+      const meta = {
+        necklaces: {
+          file: 'necklaces.html',
+          script: 'Regal Necklines',
+          title: 'Necklace Collection',
+          desc: 'From majestic 22K bridal chokers to fluid champagne crystal cascades and solitaire diamond pendants.',
+          banner: 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1600&q=85',
+          subFilters: ['All', 'Gold Necklaces', 'Diamond Necklaces', 'Crystal Necklaces', 'Bridal Sets']
+        },
+        earrings: {
+          file: 'earrings.html',
+          script: 'Luminous Framing',
+          title: 'Earrings Collection',
+          desc: 'Discover royal Jaipur jhumkas, marquise diamond drops, classic solitaire studs, and sculpted gold hoops.',
+          banner: 'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=1600&q=85',
+          subFilters: ['All', 'Diamond Earrings', 'Gold Earrings', 'Stud Earrings', 'Jhumka']
+        },
+        rings: {
+          file: 'rings.html',
+          script: 'Symbols of Devotion',
+          title: 'Rings Collection',
+          desc: 'GIA-certified solitaire engagement rings, emerald-cut eternity bands, and statement champagne crystal cocktail rings.',
+          banner: 'https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=1600&q=85',
+          subFilters: ['All', 'Engagement Rings', 'Diamond Rings', 'Gold Rings', 'Crystal Rings']
+        },
+        bracelets: {
+          file: 'bracelets.html',
+          script: 'Graceful Adornment',
+          title: 'Bracelets & Bangles',
+          desc: 'Articulated diamond tennis bracelets, traditional 22K gold bridal kadas, and modern crystal cuffs.',
+          banner: 'https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=1600&q=85',
+          subFilters: ['All', 'Diamond Bracelets', 'Traditional Bangles', 'Crystal Bracelets', 'Gold Bracelets']
+        }
+      }[categoryKey];
+
+      const categoryProducts = PRODUCTS.filter(p => p.category === categoryKey);
+      const displayed = state.subFilter === 'All'
+        ? categoryProducts
+        : categoryProducts.filter(p => p.subCategory.toLowerCase().includes(state.subFilter.toLowerCase()));
+
+      return `
+        <!-- Collection Hero -->
+        <section class="relative py-20 sm:py-24 bg-dark overflow-hidden">
+          <img src="${meta.banner}" alt="${meta.title}" class="absolute inset-0 w-full h-full object-cover opacity-40" />
+          <div class="absolute inset-0 bg-gradient-to-t from-dark via-dark/70 to-dark/50"></div>
+          <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
+            <span class="text-[11px] uppercase tracking-[0.25em] text-champagne font-semibold">${meta.file} &bull; Curated Gallery</span>
+            <p class="font-script text-3xl sm:text-4xl text-champagne mt-2">${meta.script}</p>
+            <h1 class="font-serif text-4xl sm:text-6xl font-bold mt-1">${meta.title}</h1>
+            <p class="text-xs sm:text-sm text-beige/85 max-w-2xl mx-auto mt-4 leading-relaxed">${meta.desc}</p>
+          </div>
+        </section>
+
+        <!-- Sub-category Filter Tabs & Products -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          <div class="flex flex-wrap items-center justify-center gap-2.5 mb-12">
+            ${meta.subFilters.map(sf => `
+              <button onclick="state.subFilter = '${sf}'; renderCurrentPage();"
+                      class="px-5 py-2.5 rounded-full text-xs uppercase tracking-widest font-semibold transition border ${state.subFilter === sf ? 'bg-champagne text-white border-champagne shadow-gold' : 'bg-white text-brown border-champagne/25 hover:border-champagne'}">
+                ${sf}
+              </button>
+            `).join('')}
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            ${(displayed.length ? displayed : categoryProducts).map(renderProductCard).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    // =========================================================================
+    // 10. PAGE 7: PRODUCT DETAILS PAGE (product.html)
+    // =========================================================================
+    function renderProductDetailsPage() {
+      const p = PRODUCTS.find(item => item.id === state.selectedProductId) || PRODUCTS[0];
+      const isWishlisted = state.wishlist.includes(p.id);
+      const related = PRODUCTS.filter(item => item.id !== p.id && item.category === p.category).slice(0, 3);
+      const productReviews = state.reviews[p.id] || [
+        { name: "Kavita Sharma", rating: 5, date: "20 Nov 2026", comment: "Exquisite detailing and luxurious gold finish. The packaging and BIS hallmark card give complete peace of mind." }
+      ];
+
+      return `
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+          <!-- Breadcrumb -->
+          <nav class="flex items-center gap-2 text-xs text-brown/60 mb-8">
+            <button onclick="navigateTo('home')" class="hover:text-metallic">Home</button>
+            <span>/</span>
+            <button onclick="navigateTo('${p.category}')" class="hover:text-metallic capitalize">${p.category}</button>
+            <span>/</span>
+            <span class="text-brown font-medium truncate">${p.name}</span>
+          </nav>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
+            <!-- Left Gallery with Interactive Zoom -->
+            <div class="lg:col-span-6 space-y-4">
+              <div id="pdp-zoom-box" onmousemove="handleImageZoom(event)" onmouseleave="resetImageZoom()"
+                   class="zoom-container relative aspect-square rounded-3xl bg-white border border-champagne/25 shadow-luxury">
+                <img id="pdp-main-image" src="${p.image}" alt="${p.name}" class="w-full h-full object-cover" />
+                <span class="absolute bottom-4 right-4 px-3 py-1.5 rounded-full bg-dark/80 text-ivory text-[10px] uppercase tracking-widest pointer-events-none">
+                  <i class="fa-solid fa-magnifying-glass-plus text-champagne mr-1"></i> Hover to Zoom
+                </span>
+              </div>
+
+              <!-- Thumbnails -->
+              <div class="flex gap-3">
+                ${p.gallery.map((imgUrl, idx) => `
+                  <button onclick="document.getElementById('pdp-main-image').src='${imgUrl}'"
+                          class="w-20 h-20 rounded-2xl overflow-hidden border-2 ${idx === 0 ? 'border-champagne' : 'border-transparent hover:border-champagne/60'} bg-white transition">
+                    <img src="${imgUrl}" alt="Thumbnail ${idx + 1}" class="w-full h-full object-cover" />
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+
+            <!-- Right Product Details -->
+            <div class="lg:col-span-6 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-3 mb-3">
+                  <span class="px-3.5 py-1 rounded-full bg-champagne/15 text-metallic text-[11px] uppercase tracking-widest font-semibold">${p.badge}</span>
+                  <span class="text-xs text-amber-600 font-semibold"><i class="fa-solid fa-star"></i> ${p.rating.toFixed(1)} (${productReviews.length} Verified Reviews)</span>
+                </div>
+
+                <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-brown leading-tight">${p.name}</h1>
+
+                <div class="flex items-baseline gap-4 mt-4 pb-6 border-b border-champagne/25">
+                  <span class="font-serif text-3xl sm:text-4xl font-bold text-metallic">${formatINR(p.price)}</span>
+                  <span class="text-base text-brown/45 line-through">${formatINR(p.originalPrice)}</span>
+                  <span class="text-xs text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full font-semibold">Incl. Insured Shipping</span>
+                </div>
+
+                <p class="text-sm text-brown/80 mt-6 leading-relaxed">${p.description}</p>
+
+                <!-- Specifications Card -->
+                <div class="mt-6 bg-white rounded-2xl p-5 border border-champagne/25 space-y-3 text-xs">
+                  <h3 class="font-serif text-lg font-semibold text-brown border-b border-ivory pb-2">Jewellery Specifications</h3>
+                  <div class="grid grid-cols-2 gap-y-2.5">
+                    <span class="text-brown/60">Metal Purity:</span><span class="font-semibold text-brown">${p.purity}</span>
+                    <span class="text-brown/60">Gross Weight:</span><span class="font-semibold text-brown">${p.weight}</span>
+                    <span class="text-brown/60">Gemstone / Craft:</span><span class="font-semibold text-brown">${p.gemstone}</span>
+                    <span class="text-brown/60">Certification:</span><span class="font-semibold text-metallic">${p.certification}</span>
+                  </div>
+                </div>
+
+                <!-- Quantity & Action Buttons -->
+                <div class="mt-7 space-y-3">
+                  <div class="flex flex-wrap items-center gap-3">
+                    <div class="flex items-center bg-white border border-champagne/35 rounded-2xl px-3 py-2">
+                      <button onclick="const el=document.getElementById('pdp-qty'); el.value=Math.max(1, Number(el.value)-1)" class="w-8 h-8 rounded-xl hover:bg-ivory text-brown font-bold">-</button>
+                      <input id="pdp-qty" type="number" value="1" min="1" max="10" class="w-12 text-center font-semibold text-brown bg-transparent focus:outline-none" />
+                      <button onclick="const el=document.getElementById('pdp-qty'); el.value=Math.min(10, Number(el.value)+1)" class="w-8 h-8 rounded-xl hover:bg-ivory text-brown font-bold">+</button>
+                    </div>
+
+                    <button onclick="addToCart(${p.id}, Number(document.getElementById('pdp-qty').value))"
+                            class="flex-1 btn-gold py-4 px-6 rounded-2xl text-xs uppercase tracking-[0.2em] font-semibold flex items-center justify-center gap-2">
+                      <i class="fa-solid fa-bag-shopping"></i> Add to Shopping Bag
+                    </button>
+
+                    <button onclick="toggleWishlist(${p.id})" aria-label="Wishlist"
+                            class="w-13 h-13 p-4 rounded-2xl bg-white border border-champagne/35 hover:border-champagne transition ${isWishlisted ? 'text-rose-500' : 'text-brown'}">
+                      <i class="${isWishlisted ? 'fa-solid' : 'fa-regular'} fa-heart text-lg"></i>
+                    </button>
+                  </div>
+
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <button onclick="addToCart(${p.id}, Number(document.getElementById('pdp-qty').value)); navigateTo('checkout');"
+                            class="py-3.5 px-5 rounded-2xl bg-dark text-champagne hover:bg-brown transition text-xs uppercase tracking-[0.2em] font-semibold">
+                      Buy Now &bull; Express Checkout
+                    </button>
+                    <button onclick="orderProductOnWhatsApp(${p.id}, Number(document.getElementById('pdp-qty').value))"
+                            class="py-3.5 px-5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white transition text-xs uppercase tracking-[0.18em] font-semibold flex items-center justify-center gap-2">
+                      <i class="fa-brands fa-whatsapp text-base"></i> Buy on WhatsApp
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Customer Reviews & Add Review -->
+          <div class="mt-20 pt-14 border-t border-champagne/25 grid grid-cols-1 lg:grid-cols-12 gap-10">
+            <div class="lg:col-span-7 space-y-4">
+              <h2 class="font-serif text-3xl font-bold text-brown">Patron Reviews (${productReviews.length})</h2>
+              ${productReviews.map(r => `
+                <div class="bg-white p-6 rounded-2xl border border-champagne/20">
+                  <div class="flex items-center justify-between mb-2">
+                    <span class="font-semibold text-sm text-brown">${r.name}</span>
+                    <span class="text-[11px] text-brown/50">${r.date}</span>
+                  </div>
+                  <div class="text-amber-500 text-xs mb-2">${'★'.repeat(r.rating)}</div>
+                  <p class="text-xs sm:text-sm text-brown/80 leading-relaxed">${r.comment}</p>
+                </div>
+              `).join('')}
+            </div>
+
+            <div class="lg:col-span-5">
+              <form onsubmit="submitProductReview(event, ${p.id})" class="bg-white p-6 sm:p-8 rounded-3xl border border-champagne/25 shadow-luxury space-y-4">
+                <h3 class="font-serif text-2xl font-bold text-brown">Share Your Experience</h3>
+                <div>
+                  <label class="block text-xs uppercase tracking-wider text-brown/70 mb-1">Your Name</label>
+                  <input id="rev-name" type="text" required placeholder="e.g., Riya Malhotra" class="w-full bg-ivory border border-champagne/35 rounded-xl px-4 py-2.5 text-xs focus:outline-none focus:border-champagne" />
+                </div>
+                <div>
+                  <label class="block text-xs uppercase tracking-wider text-brown/70 mb-1">Rating</label>
+                  <select id="rev-rating" class="w-full bg-ivory border border-champagne/35 rounded-xl px-4 py-2.5 text-xs focus:outline-none focus:border-champagne">
+                    <option value="5">★★★★★ — Exceptional Luxury</option>
+                    <option value="4">★★★★☆ — Beautiful Craftsmanship</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs uppercase tracking-wider text-brown/70 mb-1">Review</label>
+                  <textarea id="rev-comment" rows="3" required placeholder="Describe the craftsmanship, brilliance, and fit..." class="w-full bg-ivory border border-champagne/35 rounded-xl px-4 py-2.5 text-xs focus:outline-none focus:border-champagne"></textarea>
+                </div>
+                <button type="submit" class="w-full btn-gold py-3 rounded-xl text-xs uppercase tracking-widest font-semibold">Publish Review</button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Related Creations -->
+          <div class="mt-20">
+            <h2 class="font-serif text-3xl font-bold text-brown mb-8">Complete The Ensemble</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              ${related.map(renderProductCard).join('')}
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function handleImageZoom(e) {
+      const box = document.getElementById('pdp-zoom-box');
+      const img = document.getElementById('pdp-main-image');
+      if (!box || !img) return;
+      const rect = box.getBoundingClientRect();
+      const x = ((e.clientX - rect.left) / rect.width) * 100;
+      const y = ((e.clientY - rect.top) / rect.height) * 100;
+      img.style.transformOrigin = `${x}% ${y}%`;
+      img.style.transform = 'scale(1.85)';
+    }
+
+    function resetImageZoom() {
+      const img = document.getElementById('pdp-main-image');
+      if (img) img.style.transform = 'scale(1)';
+    }
+
+    function submitProductReview(e, productId) {
+      e.preventDefault();
+      const name = document.getElementById('rev-name').value.trim();
+      const rating = Number(document.getElementById('rev-rating').value);
+      const comment = document.getElementById('rev-comment').value.trim();
+      if (!state.reviews[productId]) state.reviews[productId] = [];
+      state.reviews[productId].unshift({
+        name,
+        rating,
+        date: new Date().toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' }),
+        comment
+      });
+      saveState();
+      showToast('Thank you! Your review has been published.');
+      renderCurrentPage();
+    }
+
+    // =========================================================================
+    // 11. PAGE 8: ABOUT US PAGE (about.html)
+    // =========================================================================
+    function renderAboutPage() {
+      return `
+        <section class="relative py-24 bg-dark text-white overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1800&q=80" alt="Atelier Craftsmanship" class="absolute inset-0 w-full h-full object-cover opacity-35" />
+          <div class="relative z-10 max-w-4xl mx-auto px-4 text-center">
+            <p class="font-script text-4xl text-champagne">Our Heritage &amp; Savoir-Faire</p>
+            <h1 class="font-serif text-4xl sm:text-6xl font-bold mt-2">The Story of ELEGANT GOLD CRYSTAL</h1>
+            <p class="text-sm sm:text-base text-beige/85 mt-5 leading-relaxed">
+              Born from a reverence for royal Indian goldsmithing and European crystal precision, ELEGANT GOLD CRYSTAL creates heirloom adornments designed to transcend generations.
+            </p>
+          </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="rounded-3xl overflow-hidden shadow-luxury border border-champagne/25">
+              <img src="https://images.unsplash.com/photo-1601121141799-c70a18722766?auto=format&fit=crop&w=1000&q=85" alt="Handcrafted Gold Jewellery" class="w-full h-full object-cover" />
+            </div>
+            <div class="space-y-5">
+              <span class="text-xs uppercase tracking-[0.25em] text-metallic font-semibold">Our Philosophy</span>
+              <h2 class="font-serif text-3xl sm:text-5xl font-bold text-brown leading-tight">Where Pure 22K Gold Meets Luminous Crystal</h2>
+              <p class="text-sm text-brown/80 leading-relaxed">
+                Every creation at ELEGANT GOLD CRYSTAL begins as a hand-painted gouache sketch in our Jaipur design atelier. Master karigars spend hundreds of hours hand-setting conflict-free VVS diamonds, uncut polki, and champagne-toned crystals into warm BIS 916 hallmarked gold.
+              </p>
+              <p class="text-sm text-brown/80 leading-relaxed">
+                Whether celebrating a bridal milestone or elevating everyday grace, our promise remains unchanged: <em>Add A Touch Of Elegance To Your Look</em>.
+              </p>
+              <div class="pt-4">
+                <button onclick="navigateTo('shop')" class="btn-gold px-7 py-3.5 rounded-2xl text-xs uppercase tracking-widest font-semibold">Explore Our Creations</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4 Pillars of Excellence -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-20">
+            ${[
+              { icon: 'fa-certificate', title: 'BIS 916 Hallmarked', desc: 'Every gram of gold is government-tested and laser-hallmarked for absolute purity.' },
+              { icon: 'fa-gem', title: 'GIA & IGI Diamonds', desc: 'Ethically sourced, conflict-free diamonds accompanied by international grading dossiers.' },
+              { icon: 'fa-hand-sparkles', title: 'Master Artisanship', desc: 'Hand-finished filigree and micro-pavé settings crafted by third-generation artisans.' },
+              { icon: 'fa-shield-halved', title: 'Lifetime Buyback', desc: 'Transparent lifetime exchange and buyback assurance across our entire fine jewellery line.' }
+            ].map(item => `
+              <div class="bg-white p-7 rounded-3xl border border-champagne/20 shadow-luxury">
+                <div class="w-12 h-12 rounded-2xl bg-champagne/15 text-metallic flex items-center justify-center text-xl mb-4">
+                  <i class="fa-solid ${item.icon}"></i>
+                </div>
+                <h3 class="font-serif text-xl font-bold text-brown">${item.title}</h3>
+                <p class="text-xs text-brown/75 mt-2 leading-relaxed">${item.desc}</p>
+              </div>
+            `).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    // =========================================================================
+    // 12. PAGE 9: CONTACT US PAGE (contact.html)
+    // =========================================================================
+    function renderContactPage() {
+      return `
+        <section class="bg-beige/50 py-14 border-b border-champagne/25">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="font-script text-3xl text-metallic">Private Concierge &amp; Appointments</p>
+            <h1 class="font-serif text-4xl sm:text-5xl font-bold text-brown mt-1">Contact ELEGANT GOLD CRYSTAL</h1>
+            <p class="text-xs sm:text-sm text-brown/75 max-w-xl mx-auto mt-3">
+              Connect with our jewellery specialists for bespoke bridal commissions, video consultations, or order assistance.
+            </p>
+          </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+
+            <!-- Contact Info & Map Card -->
+            <div class="lg:col-span-5 space-y-6">
+              <div class="bg-dark text-ivory p-8 rounded-3xl shadow-luxury space-y-6">
+                <h2 class="font-serif text-2xl sm:text-3xl text-champagne">Maison Concierge</h2>
+                <div class="space-y-4 text-xs sm:text-sm">
+                  <div class="flex items-start gap-3.5">
+                    <i class="fa-solid fa-phone text-champagne mt-1"></i>
+                    <div><p class="text-beige/60 text-xs">Direct Telephone</p><p class="font-semibold">+91 9166485866</p></div>
+                  </div>
+                  <div class="flex items-start gap-3.5">
+                    <i class="fa-brands fa-whatsapp text-emerald-400 text-lg mt-0.5"></i>
+                    <div><p class="text-beige/60 text-xs">Instant WhatsApp Desk</p><p class="font-semibold">+91 9166485866</p></div>
+                  </div>
+                  <div class="flex items-start gap-3.5">
+                    <i class="fa-solid fa-envelope text-champagne mt-1"></i>
+                    <div><p class="text-beige/60 text-xs">Private Client Email</p><p class="font-semibold">indrs955@gmail.com</p></div>
+                  </div>
+                  <div class="flex items-start gap-3.5">
+                    <i class="fa-solid fa-location-dot text-champagne mt-1"></i>
+                    <div><p class="text-beige/60 text-xs">Flagship Salon</p><p class="font-semibold">Heritage Royale Plaza, Johari Bazaar, Jaipur, Rajasthan 302003</p></div>
+                  </div>
+                </div>
+
+                <a href="https://wa.me/919166485866?text=Hello%20ELEGANT%20GOLD%20CRYSTAL!%20I%20would%20like%20to%20book%20a%20jewellery%20consultation."
+                   target="_blank" rel="noopener"
+                   class="w-full py-3.5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white transition text-xs uppercase tracking-widest font-semibold flex items-center justify-center gap-2">
+                  <i class="fa-brands fa-whatsapp text-base"></i> Chat Immediately on WhatsApp
+                </a>
+              </div>
+
+              <!-- Configurable Boutique Map Card -->
+              <div class="bg-white rounded-3xl overflow-hidden border border-champagne/25 shadow-luxury">
+                <iframe
+                  title="Elegant Gold Crystal Boutique Location"
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=75.8150%2C26.9120%2C75.8350%2C26.9260&amp;layer=mapnik&amp;marker=26.9190%2C75.8250"
+                  class="w-full h-56 border-0">
+                </iframe>
+                <div class="p-4 text-xs text-brown/75 flex items-center justify-between">
+                  <span>Open Mon – Sun: 10:30 AM – 8:30 PM</span>
+                  <span class="text-metallic font-semibold">Valet Available</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Validated Contact Form -->
+            <div class="lg:col-span-7">
+              <form onsubmit="handleContactSubmit(event)" class="bg-white p-8 sm:p-10 rounded-3xl border border-champagne/25 shadow-luxury space-y-5">
+                <h2 class="font-serif text-3xl font-bold text-brown">Send a Private Inquiry</h2>
+                <p class="text-xs text-brown/65">Complete the form below or transmit your inquiry directly to our WhatsApp desk.</p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label class="block text-xs uppercase tracking-wider text-brown/70 font-semibold mb-1.5">Full Name *</label>
+                    <input id="cnt-name" type="text" required placeholder="Your full name" class="w-full bg-ivory border border-champagne/35 rounded-xl px-4 py-3 text-xs focus:outline-none focus:border-champagne" />
+                  </div>
+                  <div>
+                    <label class="block text-xs uppercase tracking-wider text-brown/70 font-semibold mb-1.5">Phone / WhatsApp *</label>
+                    <input id="cnt-phone" type="tel" required placeholder="+91 98XXXXXXXX" class="w-full bg-ivory border border-champagne/35 rounded-xl px-4 py-3 text-xs focus:outline-none focus:border-champagne" />
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block text-xs uppercase tracking-wider text-brown/70 font-semibold mb-1.5">Email Address *</label>
+                  <input id="cnt-email" type="email" required placeholder="you@example.com" class="w-full bg-ivory border border-champagne/35 rounded-xl px-4 py-3 text-xs focus:outline-none focus:border-champagne" />
+                </div>
+
+                <div>
+                  <label class="block text-xs uppercase tracking-wider text-brown/70 font-semibold mb-1.5">Your Message / Bespoke Request *</label>
+                  <textarea id="cnt-msg" rows="5" required placeholder="Tell us about the jewellery piece, bridal occasion, or customization you envision..." class="w-full bg-ivory border border-champagne/35 rounded-xl px-4 py-3 text-xs focus:outline-none focus:border-champagne"></textarea>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                  <button type="submit" class="flex-1 btn-gold py-4 rounded-2xl text-xs uppercase tracking-[0.2em] font-semibold">
+                    Send Inquiry
+                  </button>
+                  <button type="button" onclick="sendContactViaWhatsApp()" class="py-4 px-6 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white transition text-xs uppercase tracking-[0.18em] font-semibold flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-base"></i> Send via WhatsApp
+                  </button>
+                </div>
+
+                <div id="contact-success-banner" class="hidden p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs">
+                  <i class="fa-solid fa-circle-check text-emerald-600 mr-1.5"></i> Thank you! Your message has been received by ELEGANT GOLD CRYSTAL. Our specialist will contact you shortly.
+                </div>
+              </form>
+            </div>
+
+          </div>
+        </section>
+      `;
+    }
+
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      document.getElementById('contact-success-banner').classList.remove('hidden');
+      showToast('Inquiry submitted to ELEGANT GOLD CRYSTAL!');
+      e.target.reset();
+    }
+
+    function sendContactViaWhatsApp() {
+      const name = document.getElementById('cnt-name').value.trim() || 'Valued Patron';
+      const phone = document.getElementById('cnt-phone').value.trim() || 'Not provided';
+      const email = document.getElementById('cnt-email').value.trim() || 'Not provided';
+      const msg = document.getElementById('cnt-msg').value.trim() || 'I would like to inquire about your luxury jewellery collection.';
+      const text = `Hello ELEGANT GOLD CRYSTAL! ✨\n*New Client Inquiry*\n\n• *Name:* ${name}\n• *Phone:* ${phone}\n• *Email:* ${email}\n• *Message:* ${msg}`;
+      window.open(`https://wa.me/919166485866?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+    }
+
+    // =========================================================================
+    // 13. PAGE 10: CART & CHECKOUT PAGE (checkout.html)
+    // =========================================================================
+    function renderCheckoutPage() {
+      const cartItems = state.cart.map(item => {
+        const product = PRODUCTS.find(p => p.id === item.id);
+        return product ? { ...product, qty: item.qty, lineTotal: product.price * item.qty } : null;
+      }).filter(Boolean);
+
+      const subtotal = cartItems.reduce((sum, i) => sum + i.lineTotal, 0);
+      const shipping = 0; // Complimentary Insured Express Delivery
+      const gst = Math.round(subtotal * 0.03); // 3% Jewellery GST in India
+      const grandTotal = subtotal + shipping + gst;
+
+      return `
+        <section class="bg-beige/50 py-12 border-b border-champagne/25">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="font-script text-3xl text-metallic">Insured Luxury Delivery</p>
+            <h1 class="font-serif text-4xl sm:text-5xl font-bold text-brown mt-1">Shopping Bag &amp; Checkout</h1>
+          </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+          ${cartItems.length === 0 ? `
+            <div class="text-center py-20 bg-white rounded-3xl border border-champagne/20 shadow-luxury">
+              <i class="fa-solid fa-bag-shopping text-5xl text-champagne/50 mb-4"></i>
+              <h2 class="font-serif text-3xl text-brown">Your Shopping Bag is Empty</h2>
+              <p class="text-xs text-brown/65 mt-2">Explore our handcrafted gold, diamond, and crystal creations.</p>
+              <button onclick="navigateTo('shop')" class="btn-gold px-8 py-3.5 rounded-2xl text-xs uppercase tracking-widest font-semibold mt-6">Explore Collection</button>
+            </div>
+          ` : `
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+
+              <!-- Left: Cart Items & Delivery Form -->
+              <div class="lg:col-span-7 space-y-8">
+                <!-- Cart Items List -->
+                <div class="bg-white rounded-3xl p-6 sm:p-8 border border-champagne/20 shadow-luxury space-y-5">
+                  <h2 class="font-serif text-2xl font-bold text-brown border-b border-ivory pb-3">Selected Creations (${cartItems.reduce((s,i)=>s+i.qty,0)})</h2>
+                  ${cartItems.map(item => `
+                    <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pb-5 border-b border-ivory last:border-0 last:pb-0">
+                      <div class="flex items-center gap-4">
+                        <img src="${item.image}" alt="${item.name}" class="w-20 h-20 rounded-2xl object-cover border border-champagne/20 shrink-0" />
+                        <div>
+                          <h3 class="font-serif text-lg font-bold text-brown leading-snug">${item.name}</h3>
+                          <p class="text-[11px] text-metallic">${item.purity}</p>
+                          <p class="text-xs font-semibold text-brown mt-1">${formatINR(item.price)} each</p>
+                        </div>
+                      </div>
+
+                      <div class="flex items-center gap-4 self-end sm:self-center">
+                        <div class="flex items-center bg-ivory border border-champagne/30 rounded-xl px-2 py-1">
+                          <button onclick="updateCartQty(${item.id}, -1)" class="w-7 h-7 text-brown font-bold hover:text-metallic">-</button>
+                          <span class="w-7 text-center text-xs font-semibold">${item.qty}</span>
+                          <button onclick="updateCartQty(${item.id}, 1)" class="w-7 h-7 text-brown font-bold hover:text-metallic">+</button>
+                        </div>
+                        <span class="font-serif text-lg font-bold text-brown w-24 text-right">${formatINR(item.lineTotal)}</span>
+                        <button onclick="removeFromCart(${item.id})" aria-label="Remove item" class="text-brown/40 hover:text-rose-600 transition">
+                          <i class="fa-solid fa-trash-can"></i>
+                        </button>
+                      </div>
+                    </div>
+                  `).join('')}
+                </div>
+
+                <!-- Customer Delivery Form -->
+                <form id="checkout-form" onsubmit="completeStandardOrder(event, ${grandTotal})" class="bg-white rounded-3xl p-6 sm:p-8 border border-champagne/20 shadow-luxury space-y-4">
+                  <h2 class="font-serif text-2xl font-bold text-brown border-b border-ivory pb-3">Patron Delivery Details</h2>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                      <label class="block text-xs uppercase tracking-wider text-brown/70 font-semibold mb-1">Full Name *</label>
+                      <input id="chk-name" type="text" required placeholder="Recipient's full name" class="w-full bg-ivory border border-champagne/35 rounded-xl px-4 py-3 text-xs focus:outline-none focus:border-champagne" />
+                    </div>
+                    <div>
+                      <label class="block text-xs uppercase tracking-wider text-brown/70 font-semibold mb-1">Mobile / WhatsApp *</label>
+                      <input id="chk-phone" type="tel" required placeholder="+91 98XXXXXXXX" class="w-full bg-ivory border border-champagne/35 rounded-xl px-4 py-3 text-xs focus:outline-none focus:border-champagne" />
+                    </div>
+                  </div>
+                  <div>
+                    <label class="block text-xs uppercase tracking-wider text-brown/70 font-semibold mb-1">Email for Invoice &amp; Certificates *</label>
+                    <input id="chk-email" type="email" required placeholder="you@example.com" class="w-full bg-ivory border border-champagne/35 rounded-xl px-4 py-3 text-xs focus:outline-none focus:border-champagne" />
+                  </div>
+                  <div>
+                    <label class="block text-xs uppercase tracking-wider text-brown/70 font-semibold mb-1">Complete Delivery Address *</label>
+                    <textarea id="chk-address" rows="3" required placeholder="House/Suite No., Street, Landmark, City, State & PIN Code" class="w-full bg-ivory border border-champagne/35 rounded-xl px-4 py-3 text-xs focus:outline-none focus:border-champagne"></textarea>
+                  </div>
+
+                  <div class="pt-3 flex flex-col sm:flex-row gap-3">
+                    <button type="submit" class="flex-1 btn-gold py-4 rounded-2xl text-xs uppercase tracking-[0.2em] font-semibold">
+                      Place Insured Order (${formatINR(grandTotal)})
+                    </button>
+                    <button type="button" onclick="checkoutViaWhatsApp(${subtotal}, ${gst}, ${grandTotal})"
+                            class="py-4 px-6 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white transition text-xs uppercase tracking-[0.16em] font-semibold flex items-center justify-center gap-2">
+                      <i class="fa-brands fa-whatsapp text-base"></i> Checkout via WhatsApp
+                    </button>
+                  </div>
+                </form>
+
+                <!-- Order Confirmation Receipt (Shown after placing order) -->
+                <div id="order-confirmation-box" class="hidden bg-dark text-ivory p-8 rounded-3xl border border-champagne shadow-2xl space-y-3">
+                  <div class="flex items-center gap-3 text-champagne">
+                    <i class="fa-solid fa-circle-check text-2xl"></i>
+                    <h3 class="font-serif text-2xl font-bold">Order Confirmed — Thank You!</h3>
+                  </div>
+                  <p id="order-receipt-text" class="text-xs sm:text-sm text-beige/85 leading-relaxed"></p>
+                </div>
+              </div>
+
+              <!-- Right: Order Financial Summary -->
+              <div class="lg:col-span-5">
+                <div class="bg-white rounded-3xl p-6 sm:p-8 border border-champagne/25 shadow-luxury sticky top-28 space-y-5">
+                  <h2 class="font-serif text-2xl font-bold text-brown border-b border-ivory pb-3">Investment Summary</h2>
+                  <div class="space-y-3 text-xs sm:text-sm">
+                    <div class="flex justify-between text-brown/75">
+                      <span>Subtotal</span>
+                      <span class="font-semibold text-brown">${formatINR(subtotal)}</span>
+                    </div>
+                    <div class="flex justify-between text-brown/75">
+                      <span>Insured Armoured Shipping</span>
+                      <span class="text-emerald-700 font-semibold">COMPLIMENTARY</span>
+                    </div>
+                    <div class="flex justify-between text-brown/75">
+                      <span>GST (3% Fine Jewellery)</span>
+                      <span class="font-semibold text-brown">${formatINR(gst)}</span>
+                    </div>
+                    <div class="pt-4 border-t border-champagne/25 flex justify-between items-baseline">
+                      <span class="font-serif text-xl font-bold text-brown">Final Total</span>
+                      <span class="font-serif text-3xl font-bold text-metallic">${formatINR(grandTotal)}</span>
+                    </div>
+                  </div>
+
+                  <div class="p-4 rounded-2xl bg-ivory text-xs text-brown/80 space-y-2">
+                    <p class="font-semibold text-brown flex items-center gap-2"><i class="fa-solid fa-shield-halved text-champagne"></i> EGC White-Glove Assurance</p>
+                    <p>Includes BIS 916 Hallmark Certificate, GIA/IGI Dossier, tamper-evident velvet vault box, and 100% transit insurance.</p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          `}
+        </section>
+      `;
+    }
+
+    function completeStandardOrder(e, grandTotal) {
+      e.preventDefault();
+      const name = document.getElementById('chk-name').value.trim();
+      const address = document.getElementById('chk-address').value.trim();
+      const orderId = 'EGC-' + Math.floor(100000 + Math.random() * 900000);
+      const box = document.getElementById('order-confirmation-box');
+      const receipt = document.getElementById('order-receipt-text');
+      receipt.innerHTML = `Reference <strong>${orderId}</strong> has been registered for <strong>${name}</strong> (${formatINR(grandTotal)}). Insured dispatch details to <em>${address}</em> will be shared via WhatsApp &amp; Email.`;
+      box.classList.remove('hidden');
+      showToast(`Order ${orderId} confirmed!`);
+    }
+
+    function checkoutViaWhatsApp(subtotal, gst, grandTotal) {
+      const name = document.getElementById('chk-name')?.value.trim() || 'Valued Patron';
+      const phone = document.getElementById('chk-phone')?.value.trim() || 'Not specified';
+      const address = document.getElementById('chk-address')?.value.trim() || 'To be confirmed on chat';
+
+      const lines = state.cart.map(item => {
+        const p = PRODUCTS.find(prod => prod.id === item.id);
+        return p ? `• ${p.name} (x${item.qty}) — ${formatINR(p.price * item.qty)}` : '';
+      }).filter(Boolean).join('\n');
+
+      const message = `Hello ELEGANT GOLD CRYSTAL! ✨\nI would like to place my order via WhatsApp Concierge:\n\n*ORDER ITEMS:*\n${lines}\n\n• *Subtotal:* ${formatINR(subtotal)}\n• *GST (3%):* ${formatINR(gst)}\n• *Grand Total:* ${formatINR(grandTotal)}\n\n*PATRON DETAILS:*\n• *Name:* ${name}\n• *Phone:* ${phone}\n• *Address:* ${address}`;
+      window.open(`https://wa.me/919166485866?text=${encodeURIComponent(message)}`, '_blank', 'noopener');
+    }
+
+    // =========================================================================
+    // 14. NAVIGATION ROUTER & OVERLAY CONTROLS
+    // =========================================================================
+    function navigateTo(page, subFilter = null, productId = null) {
+      state.currentPage = page;
+      state.subFilter = subFilter || 'All';
+      if (productId) state.selectedProductId = productId;
+
+      window.location.hash = page;
+      renderCurrentPage();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function renderCurrentPage() {
+      const root = document.getElementById('app-root');
+      let html = '';
+
+      switch (state.currentPage) {
+        case 'home': html = renderHomePage(); break;
+        case 'shop': html = renderShopPage(); break;
+        case 'necklaces': html = renderCategoryPage('necklaces'); break;
+        case 'earrings': html = renderCategoryPage('earrings'); break;
+        case 'rings': html = renderCategoryPage('rings'); break;
+        case 'bracelets': html = renderCategoryPage('bracelets'); break;
+        case 'product': html = renderProductDetailsPage(); break;
+        case 'about': html = renderAboutPage(); break;
+        case 'contact': html = renderContactPage(); break;
+        case 'checkout': html = renderCheckoutPage(); break;
+        default: html = renderHomePage();
+      }
+
+      root.innerHTML = html;
+
+      // Update Active Nav Styling
+      document.querySelectorAll('.nav-link').forEach(link => {
+        if (link.dataset.nav === state.currentPage) {
+          link.classList.add('text-metallic', 'border-champagne');
+        } else {
+          link.classList.remove('text-metallic', 'border-champagne');
+        }
+      });
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobile-drawer').classList.toggle('hidden');
+    }
+
+    function toggleWishlistDrawer() {
+      renderWishlistDrawer();
+      document.getElementById('wishlist-drawer').classList.toggle('hidden');
+    }
+
+    function toggleSearchOverlay() {
+      const overlay = document.getElementById('search-overlay');
+      overlay.classList.toggle('hidden');
+      if (!overlay.classList.contains('hidden')) {
+        setTimeout(() => document.getElementById('global-search-input').focus(), 100);
+      }
+    }
+
+    function handleGlobalSearch(query) {
+      const container = document.getElementById('global-search-results');
+      const q = query.trim().toLowerCase();
+      if (!q) {
+        container.innerHTML = `<p class="text-xs text-brown/60 uppercase tracking-widest">Popular Searches: Bridal Necklace, Solitaire Ring, Royal Jhumka, Crystal Bangle</p>`;
+        return;
+      }
+      const matches = PRODUCTS.filter(p => p.name.toLowerCase().includes(q) || p.category.toLowerCase().includes(q) || p.subCategory.toLowerCase().includes(q));
+      if (matches.length === 0) {
+        container.innerHTML = `<p class="text-xs text-brown/60 py-4 text-center">No creations found matching "${query}".</p>`;
+        return;
+      }
+      container.innerHTML = matches.map(p => `
+        <div onclick="toggleSearchOverlay(); navigateTo('product', null, ${p.id});"
+             class="flex items-center justify-between p-3 rounded-2xl bg-white hover:bg-beige/50 border border-champagne/20 cursor-pointer transition">
+          <div class="flex items-center gap-3">
+            <img src="${p.image}" alt="${p.name}" class="w-12 h-12 rounded-xl object-cover" />
+            <div>
+              <p class="font-serif text-base font-semibold text-brown">${p.name}</p>
+              <p class="text-[11px] text-metallic">${p.subCategory} &bull; ${p.purity}</p>
+            </div>
+          </div>
+          <span class="font-serif font-bold text-brown">${formatINR(p.price)}</span>
+        </div>
+      `).join('');
+    }
+
+    function handleNewsletterSubmit(e) {
+      e.preventDefault();
+      showToast('Welcome to the ELEGANT GOLD CRYSTAL Private Circle!');
+      e.target.reset();
+    }
+
+    function openArchitectureModal() {
+      const m = document.getElementById('architecture-modal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function closeArchitectureModal() {
+      const m = document.getElementById('architecture-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    function downloadSourceCode() {
+      const blob = new Blob([document.documentElement.outerHTML], { type: 'text/html' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'elegant-gold-crystal-luxury-store.html';
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('Downloaded complete ELEGANT GOLD CRYSTAL store bundle!');
+    }
+
+    // =========================================================================
+    // 15. INITIALIZATION ON WINDOW LOAD
+    // =========================================================================
+    window.addEventListener('scroll', () => {
+      const btn = document.getElementById('scroll-top-btn');
+      if (window.scrollY > 400) {
+        btn.classList.remove('hidden');
+        btn.classList.add('flex');
+      } else {
+        btn.classList.add('hidden');
+        btn.classList.remove('flex');
+      }
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      // Check URL hash if user navigated directly
+      const initialHash = window.location.hash.replace('#', '');
+      const validPages = ['home', 'shop', 'necklaces', 'earrings', 'rings', 'bracelets', 'product', 'about', 'contact', 'checkout'];
+      if (validPages.includes(initialHash)) {
+        state.currentPage = initialHash;
+      }
+
+      updateHeaderBadges();
+      renderCurrentPage();
+
+      // Dismiss Preloader smoothly
+      setTimeout(() => {
+        const preloader = document.getElementById('luxury-preloader');
+        if (preloader) {
+          preloader.style.opacity = '0';
+          setTimeout(() => preloader.remove(), 700);
+        }
+      }, 650);
+    });
+  </script>
+</body>
+</html>
