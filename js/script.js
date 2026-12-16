@@ -314,3 +314,16 @@ Please share your availability and details.`;
     });
   }
 });
+
+
+let m = document.getElementById("body")
+let change = "white"
+function Mode (){
+  if(change == "white"){
+    m.style.backgroundColor = "black"
+    change = "black"
+  }else{
+    m.style.backgroundColor = "white"
+    change = "white"
+  }
+}
